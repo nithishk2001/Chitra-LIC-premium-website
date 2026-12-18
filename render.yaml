@@ -3,7 +3,7 @@
 services:
   - type: web
     runtime: static
-    name: chitra-lic-advisor
+    name: Chitra-LIC-premium-website
     branch: main
     buildCommand: cd frontend && npm ci && npm run build
     staticPublishPath: frontend/dist
@@ -12,7 +12,7 @@ services:
       - key: VITE_API_BASE
         value: none
       - key: VITE_SITE_URL
-        value: https://chitra-lic-advisor.onrender.com
+        value: https://chitra-lic-premium-website.onrender.com
       - key: NODE_VERSION
         value: "22"
     headers:
