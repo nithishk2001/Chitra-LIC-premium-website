@@ -25,7 +25,9 @@ export const ADVISOR = {
 export const SITE_URL = import.meta.env.VITE_SITE_URL || 'https://www.example.com';
 
 // Backend API base. When unset, the site runs fully static and enquiries open in WhatsApp.
-export const API_BASE = import.meta.env.VITE_API_BASE ?? '/api';
+// Set VITE_API_BASE=none (or empty) for a static-only build: the form then hands over to WhatsApp.
+const apiEnv = import.meta.env.VITE_API_BASE;
+export const API_BASE = apiEnv === undefined ? '/api' : apiEnv === 'none' ? '' : apiEnv;
 
 export const DISCLAIMER = {
   en: 'Policy features, eligibility, premiums and benefits are subject to the official LIC policy document and applicable terms and conditions. Please verify details with LIC before making a purchase decision.',

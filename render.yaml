@@ -1,0 +1,30 @@
+# Render Blueprint: static site only (no backend). The callback form hands over to WhatsApp.
+# After the first deploy, set VITE_SITE_URL to the real address and redeploy.
+services:
+  - type: web
+    runtime: static
+    name: chitra-lic-advisor
+    branch: main
+    buildCommand: cd frontend && npm ci && npm run build
+    staticPublishPath: frontend/dist
+    pullRequestPreviewsEnabled: false
+    envVars:
+      - key: VITE_API_BASE
+        value: none
+      - key: VITE_SITE_URL
+        value: https://chitra-lic-advisor.onrender.com
+      - key: NODE_VERSION
+        value: "22"
+    headers:
+      - path: /*
+        name: X-Frame-Options
+        value: DENY
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /assets/*
+        name: Cache-Control
+        value: public, max-age=31536000, immutable
