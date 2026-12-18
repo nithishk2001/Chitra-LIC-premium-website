@@ -1,0 +1,690 @@
+[
+  {
+    "id": "accident-benefit-rider",
+    "name": "LIC's Accident Benefit Rider",
+    "planNo": "",
+    "uin": "512B203V03",
+    "src": 43,
+    "category": "rider",
+    "subcategory": "accident",
+    "productType": "Individual, Non-Linked, Life Rider",
+    "summary": "An optional add-on for regular-premium policies that pays an extra Accident Benefit Sum Assured if an accident causes death within 180 days.",
+    "summaryTa": "தொடர் பிரீமியம் பாலிசிகளுக்கான கூடுதல் இணைப்பு. விபத்து நடந்து 180 நாட்களுக்குள் மரணம் நேர்ந்தால் கூடுதல் விபத்துக் காப்பீட்டுத் தொகை கிடைக்கும்.",
+    "audience": ["Policyholders who want extra cover for accidental death"],
+    "keyFeatures": [
+      "Available only with eligible regular-premium base policies",
+      "Pays the Accident Benefit Sum Assured on accidental death within 180 days of the accident",
+      "Documented premium: Rs. 0.50 per thousand Accident Benefit Sum Assured irrespective of age (Rs. 1.00 per thousand for certain occupations such as police duty)"
+    ],
+    "eligibility": {
+      "minEntryAge": "As per base plan",
+      "maxEntryAge": "As per base plan rules",
+      "maturityAge": "As per base plan rules",
+      "minSumAssured": "Rs. 20,000 Accident Benefit Sum Assured",
+      "maxSumAssured": "Subject to aggregate accident benefit limits across all LIC policies (see brochure)",
+      "policyTerm": "As per base plan rules",
+      "premiumPaymentTerm": "Regular premium only",
+      "premiumFrequency": "Along with the base plan premium"
+    },
+    "benefits": {
+      "death": "Accident Benefit Sum Assured, if accidental injury results in death within 180 days. The rider must be in force on the date of the accident.",
+      "maturity": "No maturity benefit.",
+      "survival": "None.",
+      "guaranteed": "Fixed Accident Benefit Sum Assured.",
+      "nonGuaranteed": "None."
+    },
+    "riderPremium": "Rs. 0.50 per thousand Accident Benefit Sum Assured (Rs. 1.00 per thousand for specified hazardous occupations), as per the official brochure.",
+    "loan": "Not applicable.",
+    "surrender": "Not applicable.",
+    "exclusions": ["Accident exclusions as listed in the rider brochure and policy document."]
+  },
+  {
+    "id": "premium-waiver-benefit-rider",
+    "name": "LIC's Premium Waiver Benefit Rider",
+    "planNo": "",
+    "uin": "512B204V04",
+    "src": 44,
+    "category": "rider",
+    "subcategory": "waiver",
+    "productType": "Individual, Non-Linked, Life Rider",
+    "summary": "Taken on the proposer's life (usually a parent) for a policy on a child. If the proposer dies, future base premiums are waived until the rider term ends.",
+    "summaryTa": "குழந்தைக்கான பாலிசியில் முன்மொழிபவர் (பொதுவாக பெற்றோர்) பெயரில் எடுக்கப்படுவது. அவர் மரணமடைந்தால் மீதமுள்ள பிரீமியங்கள் தள்ளுபடி செய்யப்படும்.",
+    "audience": ["Parents buying a policy on a minor child"],
+    "keyFeatures": [
+      "Waives base-policy premiums falling due after the proposer's death, until the rider term ends",
+      "Rider term: outstanding PPT or (25 minus child's age), whichever is lower, minimum 5 years",
+      "Rider premium cannot exceed 30% of base plan premium"
+    ],
+    "eligibility": {
+      "minEntryAge": "18 years (completed), proposer",
+      "maxEntryAge": "55 years (nearer birthday), proposer",
+      "maturityAge": "Maximum 70 years (nearer birthday)",
+      "minSumAssured": "Sum of future base premiums payable during the rider term",
+      "maxSumAssured": "Sum of future base premiums payable during the rider term",
+      "policyTerm": "Outstanding PPT or (25 minus age of minor), minimum 5 years",
+      "premiumPaymentTerm": "As per rider term",
+      "premiumFrequency": "Along with the base plan premium"
+    },
+    "benefits": {
+      "death": "On the proposer's death during the rider term, future base premiums are waived until the rider term ends. Premiums for other riders are not waived.",
+      "maturity": "Nothing is payable on survival to the end of the rider term.",
+      "survival": "None.",
+      "guaranteed": "Premium waiver as defined.",
+      "nonGuaranteed": "None."
+    },
+    "loan": "Not applicable.",
+    "surrender": "Not applicable.",
+    "exclusions": ["Not allowed if proposer's age plus rider term exceeds 70 years.", "Other exclusions as per the rider document."]
+  },
+  {
+    "id": "accidental-death-disability-benefit-rider",
+    "name": "LIC's Accidental Death and Disability Benefit Rider",
+    "planNo": "",
+    "uin": "512B209V02",
+    "src": 45,
+    "category": "rider",
+    "subcategory": "accident",
+    "productType": "Individual, Non-Linked, Life Rider",
+    "summary": "An optional add-on that pays on accidental death, or in monthly instalments over 10 years on accidental permanent and total disability, within 180 days of an accident.",
+    "summaryTa": "விபத்தால் மரணம் அல்லது நிரந்தர முழு ஊனம் ஏற்பட்டால் பலன் தரும் கூடுதல் இணைப்பு. ஊனத்துக்கு 10 ஆண்டுகள் மாதத் தவணைகளில் வழங்கப்படும்.",
+    "audience": ["Policyholders who want accident death and disability protection"],
+    "keyFeatures": [
+      "Accidental death: lump sum Accident Benefit Sum Assured",
+      "Accidental permanent total disability: Accident Benefit Sum Assured in equal monthly instalments over 10 years; related future premiums waived",
+      "Documented premium for regular premium policies: Rs. 1.00 per annum per thousand Accident Benefit Sum Assured (flat, irrespective of age; different for hazardous occupations)"
+    ],
+    "eligibility": {
+      "minEntryAge": "As per base plan",
+      "maxEntryAge": "As per base plan rules",
+      "maturityAge": "As per base plan rules",
+      "minSumAssured": "Rs. 10,000 Accident Benefit Sum Assured",
+      "maxSumAssured": "Subject to aggregate accident benefit limits (see brochure)",
+      "policyTerm": "As per base plan rules",
+      "premiumPaymentTerm": "As per base plan",
+      "premiumFrequency": "Along with the base plan premium"
+    },
+    "benefits": {
+      "death": "Accident Benefit Sum Assured in lump sum on accidental death within 180 days.",
+      "maturity": "No maturity benefit.",
+      "survival": "Disability benefit in monthly instalments over 10 years on accidental permanent and total disability.",
+      "guaranteed": "Fixed Accident Benefit Sum Assured.",
+      "nonGuaranteed": "None."
+    },
+    "riderPremium": "Rs. 1.00 per annum per thousand Accident Benefit Sum Assured for regular premium policies, as per the official brochure (other rates apply for single premium and hazardous occupations).",
+    "loan": "Not applicable.",
+    "surrender": "Not applicable.",
+    "exclusions": ["Accident and disability exclusions as listed in the rider document."]
+  },
+  {
+    "id": "new-term-assurance-rider",
+    "name": "LIC's New Term Assurance Rider",
+    "planNo": "",
+    "uin": "512B210V02",
+    "src": 46,
+    "category": "rider",
+    "subcategory": "term",
+    "productType": "Individual, Life, Non-Linked, Term Assurance Rider",
+    "summary": "Adds extra term life cover to a non-linked base policy at inception, paying an additional death benefit during the rider term.",
+    "summaryTa": "பாலிசி தொடக்கத்தில் இணைக்கப்படும் கூடுதல் டேர்ம் காப்பீடு. ரைடர் காலத்தில் மரணமடைந்தால் கூடுதல் தொகை கிடைக்கும்.",
+    "audience": ["Policyholders who want more life cover on top of a savings plan"],
+    "keyFeatures": [
+      "Attached only to non-linked plans, only at inception",
+      "Rider Sum Assured Rs. 1 lakh to Rs. 25 lakh, not exceeding base Sum Assured",
+      "Single, regular or limited premium"
+    ],
+    "eligibility": {
+      "minEntryAge": "18 years (completed)",
+      "maxEntryAge": "60 years (nearer birthday)",
+      "maturityAge": "Cover ceases by 75 years (nearer birthday)",
+      "minSumAssured": "Rs. 1,00,000",
+      "maxSumAssured": "Rs. 25,00,000 (and not more than base Sum Assured)",
+      "policyTerm": "5 to 35 years (minimum 10 under limited premium)",
+      "premiumPaymentTerm": "Single, Regular, or Limited (5 to 34 years)",
+      "premiumFrequency": "Along with the base plan premium"
+    },
+    "benefits": {
+      "death": "Term Rider Sum Assured on Death: highest of Rider Sum Assured, 7 times annualised rider premium, or 105% of rider premiums paid (regular/limited).",
+      "maturity": "No maturity benefit.",
+      "survival": "None.",
+      "guaranteed": "Rider death benefit as defined.",
+      "nonGuaranteed": "None."
+    },
+    "loan": "Not applicable.",
+    "surrender": "Please confirm with LIC.",
+    "exclusions": ["Suicide exclusion as per the rider document."]
+  },
+  {
+    "id": "linked-accidental-death-benefit-rider",
+    "name": "LIC's Linked Accidental Death Benefit Rider",
+    "planNo": "",
+    "uin": "512A211V02",
+    "src": 47,
+    "category": "rider",
+    "subcategory": "accident",
+    "productType": "Individual, Linked, Life Rider",
+    "summary": "An accidental death add-on for unit-linked policies only, paying the Accident Benefit Sum Assured if an accident causes death within 180 days.",
+    "summaryTa": "யூலிப் பாலிசிகளுக்கு மட்டுமான விபத்து மரண கூடுதல் இணைப்பு. விபத்து நடந்து 180 நாட்களுக்குள் மரணம் நேர்ந்தால் தொகை கிடைக்கும்.",
+    "audience": ["ULIP policyholders who want accident cover"],
+    "keyFeatures": [
+      "For linked (ULIP) base policies only",
+      "Accident Benefit Sum Assured cannot exceed the base Basic Sum Assured",
+      "Rider charges are deducted from the unit fund (see brochure)"
+    ],
+    "eligibility": {
+      "minEntryAge": "As per base plan",
+      "maxEntryAge": "Can be opted until the policy anniversary at age 65 (nearer birthday) under eligible plans",
+      "maturityAge": "Cover till maturity or age 70, whichever is earlier (as stated for Protection Plus)",
+      "minSumAssured": "Rs. 10,000",
+      "maxSumAssured": "Not more than base Basic Sum Assured; aggregate limits apply",
+      "policyTerm": "As per base plan rules",
+      "premiumPaymentTerm": "As per base plan",
+      "premiumFrequency": "Please confirm with LIC."
+    },
+    "benefits": {
+      "death": "Accident Benefit Sum Assured on accidental death within 180 days of the accident.",
+      "maturity": "No maturity benefit.",
+      "survival": "None.",
+      "guaranteed": "Fixed Accident Benefit Sum Assured.",
+      "nonGuaranteed": "None."
+    },
+    "loan": "Not applicable.",
+    "surrender": "Not applicable.",
+    "exclusions": ["Accident exclusions as listed in the rider document."]
+  },
+  {
+    "id": "critical-illness-health-rider",
+    "name": "LIC's Critical Illness Health Rider",
+    "planNo": "",
+    "uin": "512B227V01",
+    "src": 48,
+    "category": "rider",
+    "subcategory": "health",
+    "productType": "Individual, Non-Linked, Health Rider",
+    "summary": "A health add-on attached at inception to non-linked life plans. It pays a fixed lump sum on diagnosis of a covered critical illness.",
+    "summaryTa": "பாலிசி தொடக்கத்தில் இணைக்கப்படும் உடல்நல கூடுதல் இணைப்பு. குறிப்பிட்ட தீவிர நோய் கண்டறியப்பட்டால் ஒரு நிலையான தொகை கிடைக்கும்.",
+    "audience": ["Policyholders who want lump-sum support for serious illness"],
+    "keyFeatures": [
+      "Option 1: 15 major critical illnesses",
+      "Option 2: 40 major critical illnesses including Assisted Living Benefit",
+      "30-day survival period after diagnosis (unless specified otherwise)",
+      "Critical Illness Sum Assured Rs. 1 lakh up to base Sum Assured, overall limit Rs. 1 crore"
+    ],
+    "eligibility": {
+      "minEntryAge": "18 years (completed)",
+      "maxEntryAge": "65 years (nearer birthday)",
+      "maturityAge": "As per brochure",
+      "minSumAssured": "Rs. 1,00,000",
+      "maxSumAssured": "Equal to base Sum Assured, overall limit Rs. 1,00,00,000",
+      "policyTerm": "As per base plan rules",
+      "premiumPaymentTerm": "As per base plan",
+      "premiumFrequency": "Along with the base plan premium"
+    },
+    "benefits": {
+      "death": "Not a death benefit rider.",
+      "maturity": "No maturity benefit.",
+      "survival": "Lump sum on diagnosis of a covered critical illness, subject to waiting and survival periods.",
+      "guaranteed": "Fixed benefit amount on a valid claim.",
+      "nonGuaranteed": "None."
+    },
+    "loan": "Not applicable.",
+    "surrender": "Please confirm with LIC.",
+    "exclusions": ["Waiting period, survival period and exclusions as per Annexure I of the rider document."]
+  },
+  {
+    "id": "female-critical-illness-benefit-rider",
+    "name": "LIC's Female Critical Illness Benefit Rider",
+    "planNo": "",
+    "uin": "512B226V01",
+    "src": 49,
+    "category": "rider",
+    "subcategory": "health",
+    "productType": "Individual, Non-Linked, Health Rider",
+    "summary": "A health add-on for women covering specified cancers and critical illnesses, common surgeries, pregnancy complications and congenital anomalies in the child, through three modules.",
+    "summaryTa": "பெண்களுக்கான உடல்நல கூடுதல் இணைப்பு. புற்றுநோய், பொதுவான அறுவை சிகிச்சைகள், கர்ப்பகால சிக்கல்கள், குழந்தையின் பிறவிக் குறைபாடுகள் — மூன்று பிரிவுகள்.",
+    "audience": ["Women policyholders seeking illness-specific cover"],
+    "keyFeatures": [
+      "Module 1: cancers and critical illnesses (e.g. 20% on early-stage cancer)",
+      "Module 2: common surgeries and illnesses in women",
+      "Module 3: pregnancy complications and congenital anomalies (entry up to 40)",
+      "180-day waiting period and 7-day survival period"
+    ],
+    "eligibility": {
+      "minEntryAge": "18 years (completed)",
+      "maxEntryAge": "Modules 1 & 2: 65 years; Module 3: 40 years (nearer birthday)",
+      "maturityAge": "Cover ceases: Modules 1 & 2 at 75; Module 3 at 45 (nearer birthday)",
+      "minSumAssured": "Rs. 1 lakh per module",
+      "maxSumAssured": "Module-wise maximums (e.g. Module 1: Rs. 4 lakh) — see brochure",
+      "policyTerm": "As per base plan rules",
+      "premiumPaymentTerm": "As per base plan",
+      "premiumFrequency": "Along with the base plan premium"
+    },
+    "benefits": {
+      "death": "Not a death benefit rider.",
+      "maturity": "No maturity benefit.",
+      "survival": "Lump sums on diagnosis or surgery as per the module schedule.",
+      "guaranteed": "Fixed benefit percentages per module.",
+      "nonGuaranteed": "None."
+    },
+    "loan": "Not applicable.",
+    "surrender": "Please confirm with LIC.",
+    "exclusions": ["180-day waiting period; 7-day survival period; module-specific exclusions as per Annexure I."]
+  },
+  {
+    "id": "single-premium-group-micro-term-insurance",
+    "name": "LIC's Single Premium Group Micro Term Insurance Plan",
+    "planNo": "",
+    "uin": "512N359V01",
+    "src": 27,
+    "category": "group",
+    "subcategory": "group-micro-term",
+    "productType": "Non-Par, Non-Linked, Group, Pure Risk, Life Micro Insurance Plan",
+    "summary": "Single-premium group micro term cover for members of homogeneous groups, with cover of Rs. 5,000 to Rs. 2 lakh per member.",
+    "summaryTa": "ஒரே வகைக் குழு உறுப்பினர்களுக்கான ஒருமுறை பிரீமியம் குழு சிறு டேர்ம் காப்பீடு. ஒரு உறுப்பினருக்கு ரூ.5,000 முதல் ரூ.2 லட்சம் வரை.",
+    "audience": ["Employers, lenders and organised groups covering their members"],
+    "keyFeatures": ["Single premium", "Cover period 1 to 120 months", "Bought by a master policyholder, not individuals"],
+    "eligibility": {
+      "minEntryAge": "18 years (completed)",
+      "maxEntryAge": "69 years (nearer birthday)",
+      "maturityAge": "Cover ceases at 70 (nearer birthday)",
+      "minSumAssured": "Rs. 5,000 per member",
+      "maxSumAssured": "Rs. 2,00,000 per member",
+      "policyTerm": "1 to 120 months",
+      "premiumPaymentTerm": "Single",
+      "premiumFrequency": "Single"
+    },
+    "benefits": {
+      "death": "Sum Assured on Death as per the scheme rules; non-accidental death within an initial period has restricted benefits (see brochure).",
+      "maturity": "None.", "survival": "None.", "guaranteed": "As per scheme rules.", "nonGuaranteed": "None."
+    },
+    "loan": "Not applicable.", "surrender": "Please confirm with LIC.", "exclusions": ["As per the master policy."]
+  },
+  {
+    "id": "one-year-renewable-group-micro-term-assurance",
+    "name": "LIC's One Year Renewable Group Micro Term Assurance Plan",
+    "planNo": "",
+    "uin": "512N335V01",
+    "src": 29,
+    "category": "group",
+    "subcategory": "group-micro-term",
+    "productType": "Non-Par, Non-Linked, Group, Pure Risk, Life Micro Insurance Plan",
+    "summary": "Annually renewable group micro term cover of Rs. 5,000 to Rs. 2 lakh per member, for groups of at least 25.",
+    "summaryTa": "குறைந்தது 25 பேர் கொண்ட குழுக்களுக்கான ஆண்டுதோறும் புதுப்பிக்கும் குழு சிறு டேர்ம் காப்பீடு.",
+    "audience": ["Groups providing basic life cover to members"],
+    "keyFeatures": ["Annually renewable", "Minimum group size 25", "Bought by a master policyholder"],
+    "eligibility": {
+      "minEntryAge": "18 years (completed)", "maxEntryAge": "64 years", "maturityAge": "Renewal up to 64 years",
+      "minSumAssured": "Rs. 5,000 per member", "maxSumAssured": "Rs. 2,00,000 per member",
+      "policyTerm": "Annually renewable", "premiumPaymentTerm": "Yearly", "premiumFrequency": "Please confirm with LIC."
+    },
+    "benefits": {
+      "death": "Higher of Basic Sum Assured or 7 times annualised premium, as per scheme rules. Non-accidental death within 30 days of entry has restrictions.",
+      "maturity": "None.", "survival": "None.", "guaranteed": "As per scheme rules.", "nonGuaranteed": "None."
+    },
+    "loan": "Not applicable.", "surrender": "Please confirm with LIC.", "exclusions": ["As per the master policy."]
+  },
+  {
+    "id": "new-one-year-renewable-group-term-assurance-i",
+    "name": "LIC's New One Year Renewable Group Term Assurance Plan I",
+    "planNo": "",
+    "uin": "512N275V04",
+    "src": 33,
+    "category": "group",
+    "subcategory": "group-term",
+    "productType": "Non-Par, Non-Linked, Life, Group, Pure Risk Plan",
+    "summary": "Annually renewable group term cover for employer-employee groups (minimum 25) and other homogeneous groups (minimum 50).",
+    "summaryTa": "நிறுவன ஊழியர் குழுக்கள் (குறைந்தது 25) மற்றும் பிற குழுக்களுக்கு (குறைந்தது 50) ஆண்டுதோறும் புதுப்பிக்கும் குழு டேர்ம் காப்பீடு.",
+    "audience": ["Employers and organised groups"],
+    "keyFeatures": ["Annually renewable", "No maximum sum assured", "Entry from age 8"],
+    "eligibility": {
+      "minEntryAge": "8 years (completed)", "maxEntryAge": "75 years", "maturityAge": "Renewal up to 80 years",
+      "minSumAssured": "Rs. 10,000", "maxSumAssured": "No limit",
+      "policyTerm": "Annually renewable", "premiumPaymentTerm": "Yearly", "premiumFrequency": "Please confirm with LIC."
+    },
+    "benefits": {
+      "death": "Higher of Sum Assured or 7 times annualised premium, as per scheme rules.",
+      "maturity": "None.", "survival": "None.", "guaranteed": "As per scheme rules.", "nonGuaranteed": "None."
+    },
+    "loan": "Not applicable.", "surrender": "Please confirm with LIC.", "exclusions": ["As per the master policy."]
+  },
+  {
+    "id": "new-one-year-renewable-group-term-assurance-ii",
+    "name": "LIC's New One Year Renewable Group Term Assurance Plan II",
+    "planNo": "",
+    "uin": "512N276V04",
+    "src": 38,
+    "category": "group",
+    "subcategory": "group-term",
+    "productType": "Non-Par, Non-Linked, Life, Group, Pure Risk Plan",
+    "summary": "Annually renewable group term cover for employer-employee and other homogeneous groups, with age-based death benefit definitions.",
+    "summaryTa": "ஊழியர் மற்றும் பிற குழுக்களுக்கான ஆண்டுதோறும் புதுப்பிக்கும் குழு டேர்ம் காப்பீடு.",
+    "audience": ["Employers and organised groups"],
+    "keyFeatures": ["Annually renewable", "Maximum sum assured as per underwriting policy"],
+    "eligibility": {
+      "minEntryAge": "8 years (completed)", "maxEntryAge": "75 years", "maturityAge": "Renewal up to 80 years",
+      "minSumAssured": "Rs. 10,000", "maxSumAssured": "As per underwriting policy",
+      "policyTerm": "Annually renewable", "premiumPaymentTerm": "Yearly", "premiumFrequency": "Please confirm with LIC."
+    },
+    "benefits": {
+      "death": "For age below 50: higher of Sum Assured or 7 times annualised premium; other ages as per brochure.",
+      "maturity": "None.", "survival": "None.", "guaranteed": "As per scheme rules.", "nonGuaranteed": "None."
+    },
+    "loan": "Not applicable.", "surrender": "Please confirm with LIC.", "exclusions": ["As per the master policy."]
+  },
+  {
+    "id": "group-term-ease-plan",
+    "name": "LIC's Group Term Ease Plan",
+    "planNo": "",
+    "uin": "512N366V01",
+    "src": 42,
+    "category": "group",
+    "subcategory": "group-term",
+    "productType": "Non-Par, Non-Linked, Life, Group, Pure Risk Plan",
+    "summary": "Monthly renewable group term cover of Rs. 10,000 to Rs. 10 lakh per member, for groups of at least 100.",
+    "summaryTa": "குறைந்தது 100 பேர் கொண்ட குழுக்களுக்கான மாதந்தோறும் புதுப்பிக்கும் குழு டேர்ம் காப்பீடு.",
+    "audience": ["Employers and large groups wanting flexible monthly cover"],
+    "keyFeatures": ["Monthly renewable", "Minimum group size 100", "Minimum death benefit 105% of premiums paid"],
+    "eligibility": {
+      "minEntryAge": "18 years (completed)", "maxEntryAge": "60 years", "maturityAge": "Renewal up to 60 years",
+      "minSumAssured": "Rs. 10,000", "maxSumAssured": "Rs. 10,00,000",
+      "policyTerm": "Monthly renewable", "premiumPaymentTerm": "Monthly", "premiumFrequency": "Please confirm with LIC."
+    },
+    "benefits": {
+      "death": "Sum Assured as per scheme rules, minimum 105% of premiums paid for the member.",
+      "maturity": "None.", "survival": "None.", "guaranteed": "As per scheme rules.", "nonGuaranteed": "None."
+    },
+    "loan": "Not applicable.", "surrender": "Please confirm with LIC.", "exclusions": ["As per the master policy."]
+  },
+  {
+    "id": "single-premium-group-insurance",
+    "name": "LIC's Single Premium Group Insurance Plan",
+    "planNo": "",
+    "uin": "512N298V02",
+    "src": 37,
+    "category": "group",
+    "subcategory": "group-term",
+    "productType": "Non-Par, Non-Linked, Life, Group, Pure Risk Plan",
+    "summary": "Single-premium group term cover for 2 to 7 years, Rs. 10,000 to Rs. 10 lakh per member, for groups of at least 50.",
+    "summaryTa": "2 முதல் 7 ஆண்டுகளுக்கான ஒருமுறை பிரீமியம் குழு டேர்ம் காப்பீடு. குறைந்தது 50 பேர் கொண்ட குழுக்களுக்கு.",
+    "audience": ["Employers and homogeneous groups"],
+    "keyFeatures": ["Single premium", "Cover period 2 to 7 years", "Minimum group size 50"],
+    "eligibility": {
+      "minEntryAge": "18 years (completed)", "maxEntryAge": "60 years", "maturityAge": "Maximum 65 years",
+      "minSumAssured": "Rs. 10,000", "maxSumAssured": "Rs. 10,00,000",
+      "policyTerm": "2 to 7 years", "premiumPaymentTerm": "Single", "premiumFrequency": "Single"
+    },
+    "benefits": {
+      "death": "Higher of Sum Assured or 1.25 times single premium, as per scheme rules.",
+      "maturity": "Please confirm with LIC.", "survival": "None.", "guaranteed": "As per scheme rules.", "nonGuaranteed": "None."
+    },
+    "loan": "Not applicable.", "surrender": "Please confirm with LIC.", "exclusions": ["As per the master policy."]
+  },
+  {
+    "id": "group-credit-life-insurance",
+    "name": "LIC's Group Credit Life Insurance Plan",
+    "planNo": "",
+    "uin": "512N302V02",
+    "src": 39,
+    "category": "group",
+    "subcategory": "group-credit-life",
+    "productType": "Non-Par, Non-Linked, Life, Group, Pure Risk Plan",
+    "summary": "Single-premium group credit life cover for borrowers of housing, vehicle, education and similar loans, arranged through the lending institution.",
+    "summaryTa": "வீடு, வாகனம், கல்விக் கடன் பெற்றவர்களுக்கு, கடன் வழங்கும் நிறுவனம் மூலம் வழங்கப்படும் குழு கடன் ஆயுள் காப்பீடு.",
+    "audience": ["Lending institutions covering their borrowers"],
+    "keyFeatures": ["Single premium", "Several cover options including reducing cover as per Risk Cover Schedule", "Cover period 2 to 35 years"],
+    "eligibility": {
+      "minEntryAge": "18 years (completed)", "maxEntryAge": "60 years", "maturityAge": "Maximum 65 years",
+      "minSumAssured": "Rs. 4,00,000", "maxSumAssured": "No limit; consistent with original loan amount",
+      "policyTerm": "2 to 35 years (depends on option)", "premiumPaymentTerm": "Single", "premiumFrequency": "Single"
+    },
+    "benefits": {
+      "death": "Sum Assured as per the Risk Cover Schedule or option chosen.",
+      "maturity": "None.", "survival": "None.", "guaranteed": "As per scheme rules.", "nonGuaranteed": "None."
+    },
+    "loan": "Not applicable.", "surrender": "Please confirm with LIC.", "exclusions": ["As per the master policy."]
+  },
+  {
+    "id": "new-group-gratuity-cash-accumulation",
+    "name": "LIC's New Group Gratuity Cash Accumulation Plan",
+    "planNo": "",
+    "uin": "512N281V04",
+    "src": 31,
+    "category": "group",
+    "subcategory": "employee-benefit",
+    "productType": "Non-Par, Non-Linked, Life, Group Savings Plan",
+    "summary": "Helps employers fund their gratuity obligation to employees, with a life cover element.",
+    "summaryTa": "ஊழியர்களுக்கான கிராஜுட்டி கடமையை நிறுவனங்கள் நிதியளிக்க உதவும் குழுத் திட்டம்.",
+    "audience": ["Employers managing gratuity liabilities"],
+    "keyFeatures": ["Funding per AS-15 (Revised)/Ind AS 19", "Minimum contribution Rs. 10,000 at inception", "Life cover on death in service"],
+    "eligibility": {
+      "minEntryAge": "18 years (completed)", "maxEntryAge": "75 years", "maturityAge": "Maximum 81 years",
+      "minSumAssured": "Please confirm with LIC.", "maxSumAssured": "Please confirm with LIC.",
+      "policyTerm": "Please confirm with LIC.", "premiumPaymentTerm": "As per funding requirement", "premiumFrequency": "Please confirm with LIC."
+    },
+    "benefits": {
+      "death": "Gratuity benefit as per scheme rules plus Sum Assured (if risk premiums paid).",
+      "maturity": "Benefits on exit as per scheme rules.", "survival": "None.", "guaranteed": "As per scheme rules.", "nonGuaranteed": "Please confirm with LIC."
+    },
+    "loan": "Not applicable.", "surrender": "Please confirm with LIC.", "exclusions": ["As per the master policy."]
+  },
+  {
+    "id": "new-group-leave-encashment",
+    "name": "LIC's New Group Leave Encashment Plan",
+    "planNo": "",
+    "uin": "512N282V04",
+    "src": 32,
+    "category": "group",
+    "subcategory": "employee-benefit",
+    "productType": "Non-Par, Non-Linked, Life, Group Savings Plan",
+    "summary": "Helps employers fund leave encashment liabilities to employees, with a life cover element.",
+    "summaryTa": "ஊழியர்களின் விடுப்பு பணமாக்கல் கடமையை நிறுவனங்கள் நிதியளிக்க உதவும் குழுத் திட்டம்.",
+    "audience": ["Employers managing leave encashment liabilities"],
+    "keyFeatures": ["Funding per AS-15 (Revised)/Ind AS 19", "Minimum contribution Rs. 10,000 at inception"],
+    "eligibility": {
+      "minEntryAge": "18 years (completed)", "maxEntryAge": "75 years", "maturityAge": "Maximum 81 years",
+      "minSumAssured": "Please confirm with LIC.", "maxSumAssured": "Please confirm with LIC.",
+      "policyTerm": "Please confirm with LIC.", "premiumPaymentTerm": "As per funding requirement", "premiumFrequency": "Please confirm with LIC."
+    },
+    "benefits": {
+      "death": "Leave encashment benefit as per scheme rules plus Sum Assured (if risk premiums paid).",
+      "maturity": "Benefits on exit as per scheme rules.", "survival": "None.", "guaranteed": "As per scheme rules.", "nonGuaranteed": "Please confirm with LIC."
+    },
+    "loan": "Not applicable.", "surrender": "Please confirm with LIC.", "exclusions": ["As per the master policy."]
+  },
+  {
+    "id": "new-group-superannuation-cash-accumulation",
+    "name": "LIC's New Group Superannuation Cash Accumulation Plan",
+    "planNo": "",
+    "uin": "512N274V03",
+    "src": 28,
+    "category": "group",
+    "subcategory": "employee-benefit",
+    "productType": "Non-Par, Non-Linked, Pension, Group Savings Plan",
+    "summary": "Manages an employer's superannuation (pension) fund for defined contribution or defined benefit schemes.",
+    "summaryTa": "நிறுவனத்தின் ஓய்வூதிய (சூப்பர்அனுவேஷன்) நிதியை நிர்வகிக்கும் குழுத் திட்டம்.",
+    "audience": ["Employers and trustees running superannuation schemes"],
+    "keyFeatures": ["Defined contribution and defined benefit schemes", "Benefits on death, resignation, retirement or termination as per scheme rules"],
+    "eligibility": {
+      "minEntryAge": "18 years (completed)", "maxEntryAge": "75 years", "maturityAge": "Maximum 85 years",
+      "minSumAssured": "Not applicable", "maxSumAssured": "Not applicable",
+      "policyTerm": "Please confirm with LIC.", "premiumPaymentTerm": "As per scheme", "premiumFrequency": "Please confirm with LIC."
+    },
+    "benefits": {
+      "death": "Policy account value as per scheme rules.", "maturity": "Benefits on exit as per scheme rules.", "survival": "None.",
+      "guaranteed": "Please confirm with LIC.", "nonGuaranteed": "Please confirm with LIC."
+    },
+    "loan": "Not applicable.", "surrender": "Please confirm with LIC.", "exclusions": ["As per the master policy."]
+  },
+  {
+    "id": "group-post-retirement-medical-benefit",
+    "name": "LIC's Group Post Retirement Medical Benefit Plan",
+    "planNo": "",
+    "uin": "512N352V01",
+    "src": 30,
+    "category": "group",
+    "subcategory": "employee-benefit",
+    "goalsExtra": ["health"],
+    "productType": "Non-Par, Non-Linked, Life, Group Savings Plan",
+    "summary": "Helps employers meet their post-retirement medical benefit obligations to employees, with life cover while in service.",
+    "summaryTa": "ஓய்வுக்குப் பின் ஊழியர்களின் மருத்துவச் செலவு கடமையை நிறுவனங்கள் நிறைவேற்ற உதவும் குழுத் திட்டம்.",
+    "audience": ["Employers offering post-retirement medical benefits"],
+    "keyFeatures": ["New entrants up to age 75; life cover renewal up to 80", "Benefits as per scheme rules, subject to fund availability"],
+    "eligibility": {
+      "minEntryAge": "Please confirm with LIC.", "maxEntryAge": "75 years (nearer birthday)", "maturityAge": "Life cover renewal up to 80",
+      "minSumAssured": "Please confirm with LIC.", "maxSumAssured": "Please confirm with LIC.",
+      "policyTerm": "Please confirm with LIC.", "premiumPaymentTerm": "As per scheme", "premiumFrequency": "Please confirm with LIC."
+    },
+    "benefits": {
+      "death": "Sum Assured on death in service before retirement, plus benefits as per scheme rules.",
+      "maturity": "Benefits on retirement/exit as per scheme rules.", "survival": "None.",
+      "guaranteed": "As per scheme rules.", "nonGuaranteed": "Subject to availability of funds."
+    },
+    "loan": "Not applicable.", "surrender": "Please confirm with LIC.", "exclusions": ["As per the master policy."]
+  },
+  {
+    "id": "group-benefits-secure-plan",
+    "name": "LIC's Group Benefits Secure Plan",
+    "planNo": "",
+    "uin": "512N367V01",
+    "src": 41,
+    "category": "group",
+    "subcategory": "employee-benefit",
+    "productType": "Non-Par, Non-Linked, Life, Group Savings Plan",
+    "summary": "For employer-employee groups to fund employee benefits (other than superannuation) as per scheme rules, with life cover.",
+    "summaryTa": "சூப்பர்அனுவேஷன் தவிர்த்த பிற ஊழியர் நலன்களை நிதியளிக்க நிறுவனங்களுக்கான குழுத் திட்டம்.",
+    "audience": ["Employers funding employee benefits"],
+    "keyFeatures": ["Employer-employee groups only", "Renewal ages 19 to 80"],
+    "eligibility": {
+      "minEntryAge": "18 years (completed)", "maxEntryAge": "75 years", "maturityAge": "Renewal up to 80 years",
+      "minSumAssured": "Please confirm with LIC.", "maxSumAssured": "Please confirm with LIC.",
+      "policyTerm": "Please confirm with LIC.", "premiumPaymentTerm": "As per scheme", "premiumFrequency": "Please confirm with LIC."
+    },
+    "benefits": {
+      "death": "Sum Assured on Death plus scheme benefits, as per the brochure.",
+      "maturity": "Benefits as per scheme rules.", "survival": "None.", "guaranteed": "As per scheme rules.", "nonGuaranteed": "Please confirm with LIC."
+    },
+    "loan": "Not applicable.", "surrender": "Please confirm with LIC.", "exclusions": ["As per the master policy."]
+  },
+  {
+    "id": "group-assurance-plan",
+    "name": "LIC's Group Assurance Plan",
+    "planNo": "",
+    "uin": "512G344V02",
+    "src": 36,
+    "category": "group",
+    "subcategory": "government-scheme",
+    "productType": "Non-Par, Non-Linked, Life, Group, Savings Plan (Government Scheme)",
+    "summary": "Designed for PSUs/organisations that must pay compensation to Project Affected Persons, providing regular income and a family income benefit on death.",
+    "summaryTa": "திட்டத்தால் பாதிக்கப்பட்டோருக்கு இழப்பீடு வழங்க வேண்டிய பொதுத்துறை நிறுவனங்களுக்கான குழுத் திட்டம். வழக்கமான வருமானம் மற்றும் குடும்ப வருமானப் பலன்.",
+    "audience": ["PSUs and organisations compensating Project Affected Persons"],
+    "keyFeatures": ["Regular survival benefit (min Rs. 12,000 p.a. per member)", "Coverage 20 to 35 years", "Minimum group size 10"],
+    "eligibility": {
+      "minEntryAge": "18 years (completed)", "maxEntryAge": "90 years", "maturityAge": "Maximum 110 years",
+      "minSumAssured": "Minimum survival benefit Rs. 12,000 p.a.", "maxSumAssured": "No limit",
+      "policyTerm": "20 to 35 years", "premiumPaymentTerm": "Please confirm with LIC.", "premiumFrequency": "Please confirm with LIC."
+    },
+    "benefits": {
+      "death": "Rs. 10,000 lump sum plus Family Income Benefit for the outstanding period of coverage.",
+      "maturity": "Please confirm with LIC.", "survival": "Regular monthly/quarterly/half-yearly/yearly payments during the period of coverage.",
+      "guaranteed": "As per scheme rules.", "nonGuaranteed": "None."
+    },
+    "loan": "Not applicable.", "surrender": "Please confirm with LIC.", "exclusions": ["As per the master policy."]
+  },
+  {
+    "id": "group-accident-benefit-rider",
+    "name": "LIC's Group Accident Benefit Rider",
+    "planNo": "",
+    "uin": "512B213V01",
+    "src": 35,
+    "category": "group",
+    "subcategory": "group-rider",
+    "productType": "Non-Linked, Group Life Rider",
+    "summary": "An optional rider under non-linked yearly renewable group products that pays the Accident Benefit Sum Assured on accidental death within 180 days.",
+    "summaryTa": "ஆண்டுதோறும் புதுப்பிக்கும் குழுத் திட்டங்களுக்கான விபத்து மரண கூடுதல் இணைப்பு.",
+    "audience": ["Groups adding accident cover to group term schemes"],
+    "keyFeatures": ["Up to 3 times base Sum Assured", "Aggregate group accident cover limit Rs. 1 crore"],
+    "eligibility": {
+      "minEntryAge": "As per base group policy", "maxEntryAge": "As per base group policy", "maturityAge": "As per base group policy",
+      "minSumAssured": "Same as base policy", "maxSumAssured": "3 times base Sum Assured, aggregate limit Rs. 1 crore",
+      "policyTerm": "Yearly renewable", "premiumPaymentTerm": "As per base policy", "premiumFrequency": "Please confirm with LIC."
+    },
+    "benefits": {
+      "death": "Accident Benefit Sum Assured on accidental death within 180 days, as per scheme rules.",
+      "maturity": "None.", "survival": "None.", "guaranteed": "As per scheme rules.", "nonGuaranteed": "None."
+    },
+    "loan": "Not applicable.", "surrender": "Not applicable.", "exclusions": ["As per the rider document."]
+  },
+  {
+    "id": "smart-pension-group",
+    "name": "LIC's Smart Pension (Group)",
+    "planNo": "",
+    "uin": "512N386V01",
+    "src": 40,
+    "category": "group",
+    "subcategory": "group-annuity",
+    "productType": "Non-Par, Non-Linked, Individual/Group, Savings, Immediate Annuity Plan",
+    "summary": "The group variant of Smart Pension, listed under LIC's P&GS group business. The same UIN covers individual and group versions.",
+    "summaryTa": "ஸ்மார்ட் பென்ஷனின் குழு வடிவம். தனிநபர் மற்றும் குழு வடிவங்களுக்கு ஒரே UIN.",
+    "audience": ["Employers and groups purchasing annuities for members"],
+    "keyFeatures": ["Immediate annuity options", "Purchased through a master policyholder"],
+    "eligibility": {
+      "minEntryAge": "Please confirm with LIC.", "maxEntryAge": "Please confirm with LIC.", "maturityAge": "Not applicable",
+      "minSumAssured": "Please confirm with LIC.", "maxSumAssured": "Please confirm with LIC.",
+      "policyTerm": "Lifetime annuity", "premiumPaymentTerm": "Single", "premiumFrequency": "Single"
+    },
+    "benefits": {
+      "death": "As per the annuity option chosen.", "maturity": "None.", "survival": "Annuity payments as per option.",
+      "guaranteed": "Annuity rates guaranteed at inception.", "nonGuaranteed": "None."
+    },
+    "loan": "Please confirm with LIC.", "surrender": "Please confirm with LIC.", "exclusions": []
+  },
+  {
+    "id": "pmjjby",
+    "name": "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY)",
+    "planNo": "",
+    "uin": "512G300V01",
+    "src": 34,
+    "category": "group",
+    "subcategory": "government-scheme",
+    "productType": "Group, Government Scheme",
+    "summary": "A government-backed group term scheme listed under LIC's group business. LIC's site does not provide documents for this entry and also lists it under withdrawn P&GS products.",
+    "summaryTa": "LIC குழு வணிகப் பட்டியலில் உள்ள அரசுத் திட்டம். அதிகாரப்பூர்வ ஆவணங்கள் இணையதளத்தில் இல்லை; திரும்பப் பெறப்பட்ட பட்டியலிலும் உள்ளது.",
+    "audience": ["Please confirm with LIC."],
+    "keyFeatures": ["Please confirm with LIC."],
+    "eligibility": {
+      "minEntryAge": "Please confirm with LIC.", "maxEntryAge": "Please confirm with LIC.", "maturityAge": "Please confirm with LIC.",
+      "minSumAssured": "Please confirm with LIC.", "maxSumAssured": "Please confirm with LIC.",
+      "policyTerm": "Please confirm with LIC.", "premiumPaymentTerm": "Please confirm with LIC.", "premiumFrequency": "Please confirm with LIC."
+    },
+    "benefits": {
+      "death": "Please confirm with LIC.", "maturity": "Please confirm with LIC.", "survival": "Please confirm with LIC.",
+      "guaranteed": "Please confirm with LIC.", "nonGuaranteed": "Please confirm with LIC."
+    },
+    "loan": "Please confirm with LIC.", "surrender": "Please confirm with LIC.", "exclusions": []
+  },
+  {
+    "id": "wealth-builder-plus",
+    "name": "LIC's Wealth Builder Plus",
+    "planNo": "",
+    "uin": "IIOLIC001V01202526",
+    "src": 13,
+    "category": "gift-city",
+    "subcategory": "gift-city",
+    "productType": "GIFT City (IFSC) product",
+    "summary": "Listed on LIC's GIFT City Plans page. LIC's site provides only a product image for this entry, so features and eligibility are not published in a verifiable document.",
+    "summaryTa": "LIC-இன் GIFT City திட்டப் பக்கத்தில் பட்டியலிடப்பட்டுள்ளது. விவரங்கள் அதிகாரப்பூர்வ ஆவணமாக வெளியிடப்படவில்லை.",
+    "audience": ["Eligibility for GIFT City (IFSC) products is restricted. Please confirm with LIC."],
+    "keyFeatures": ["Offered through LIC's GIFT City (IFSC) operations, separate from domestic products"],
+    "eligibility": {
+      "minEntryAge": "Please confirm with LIC.", "maxEntryAge": "Please confirm with LIC.", "maturityAge": "Please confirm with LIC.",
+      "minSumAssured": "Please confirm with LIC.", "maxSumAssured": "Please confirm with LIC.",
+      "policyTerm": "Please confirm with LIC.", "premiumPaymentTerm": "Please confirm with LIC.", "premiumFrequency": "Please confirm with LIC."
+    },
+    "benefits": {
+      "death": "Please confirm with LIC.", "maturity": "Please confirm with LIC.", "survival": "Please confirm with LIC.",
+      "guaranteed": "Please confirm with LIC.", "nonGuaranteed": "Please confirm with LIC."
+    },
+    "loan": "Please confirm with LIC.", "surrender": "Please confirm with LIC.", "exclusions": [],
+    "statusOverride": "verification",
+    "statusNote": "Only a product image is published on licindia.in; no brochure or policy document is available to verify features."
+  }
+]

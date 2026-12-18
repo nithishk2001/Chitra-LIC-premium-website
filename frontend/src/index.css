@@ -1,0 +1,237 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5.5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply font-sans text-[17px] leading-[1.65];
+  }
+  /* Tamil script needs more vertical room and slightly smaller display sizes */
+  html[lang='ta'] body {
+    @apply leading-[1.85];
+  }
+  html[lang='ta'] .font-display {
+    font-family: 'Noto Sans Tamil', 'DM Serif Display', serif;
+    font-weight: 600;
+    letter-spacing: 0;
+    line-height: 1.35;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  :focus-visible {
+    outline: 3px solid #c6a66b;
+    outline-offset: 3px;
+    border-radius: 6px;
+  }
+  ::selection {
+    background: #e9dcc0;
+    color: #101d35;
+  }
+  [hidden] {
+    display: none !important;
+  }
+}
+
+@layer components {
+  .skip-link {
+    @apply absolute left-4 top-[-100px] z-[100] rounded-lg bg-midnight px-4 py-2 text-ivory;
+  }
+  .skip-link:focus {
+    top: 1rem;
+  }
+  .wrap {
+    @apply mx-auto w-full max-w-[1200px] px-5 sm:px-8;
+  }
+  .section {
+    @apply py-16 md:py-24;
+  }
+  .h-display {
+    @apply font-display text-[2.5rem] leading-[1.08] tracking-[-0.01em] text-midnight sm:text-[3.25rem] lg:text-[4.1rem];
+  }
+  .h-section {
+    @apply font-display text-[1.9rem] leading-[1.15] text-midnight md:text-[2.6rem];
+  }
+  .h-card {
+    @apply font-display text-[1.35rem] leading-[1.2] text-midnight;
+  }
+  html[lang='ta'] .h-display {
+    @apply text-[1.95rem] sm:text-[2.5rem] lg:text-[3rem];
+  }
+  html[lang='ta'] .h-section {
+    @apply text-[1.5rem] md:text-[2rem];
+  }
+  html[lang='ta'] .h-card {
+    @apply text-[1.1rem];
+  }
+  .lead {
+    @apply max-w-prose text-[1.1rem] text-slate md:text-[1.2rem];
+  }
+
+  .btn {
+    @apply inline-flex min-h-[48px] items-center justify-center gap-2 rounded-full px-6 py-3 text-[15px] font-semibold transition-colors duration-200;
+  }
+  .btn-primary {
+    @apply btn bg-midnight text-ivory hover:bg-royal;
+  }
+  .btn-gold {
+    @apply btn bg-gold text-midnight hover:bg-[#d4b884];
+  }
+  .btn-ghost {
+    @apply btn border border-midnight/20 text-midnight hover:border-midnight/60 hover:bg-white;
+  }
+  .btn-ghost-light {
+    @apply btn border border-ivory/30 text-ivory hover:border-gold hover:text-gold;
+  }
+  .btn-sm {
+    @apply min-h-[40px] px-4 py-2 text-[14px];
+  }
+  .link {
+    @apply font-semibold text-royal underline decoration-gold decoration-2 underline-offset-4 hover:text-midnight;
+  }
+
+  .panel {
+    @apply rounded-panel border border-midnight/[0.07] bg-white shadow-lift;
+  }
+
+  .field-label {
+    @apply mb-1.5 block text-[14px] font-semibold text-charcoal;
+  }
+  .field {
+    @apply block min-h-[48px] w-full rounded-xl border border-midnight/15 bg-white px-4 py-3 text-[16px] text-charcoal placeholder:text-slate/70 focus:border-gold focus:outline-none focus:ring-2 focus:ring-gold/40;
+  }
+  .field[aria-invalid='true'] {
+    @apply border-red-700 ring-1 ring-red-700/30;
+  }
+  .field-error {
+    @apply mt-1.5 text-[14px] font-medium text-red-800;
+  }
+
+  .chip {
+    @apply inline-flex min-h-[40px] items-center rounded-full border border-midnight/15 bg-white px-4 text-[14px] font-medium text-charcoal transition-colors hover:border-midnight/40;
+  }
+  .chip[aria-pressed='true'] {
+    @apply border-midnight bg-midnight text-ivory;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[12.5px] font-semibold;
+  }
+  .badge-active {
+    @apply badge bg-emerald-50 text-emerald-900;
+  }
+  .badge-warn {
+    @apply badge bg-amber-50 text-amber-900;
+  }
+  .badge-muted {
+    @apply badge bg-mist text-slate;
+  }
+  .badge-risk {
+    @apply badge bg-rose-50 text-rose-900;
+  }
+
+  .toast {
+    @apply flex max-w-md items-start rounded-xl px-4 py-3 text-[15px] shadow-lift;
+  }
+  .toast-info {
+    @apply bg-midnight text-ivory;
+  }
+  .toast-success {
+    @apply bg-emerald-900 text-white;
+  }
+  .toast-error {
+    @apply bg-red-900 text-white;
+  }
+
+  .skeleton {
+    @apply animate-pulse rounded-lg bg-mist;
+  }
+
+  .gold-rule {
+    @apply h-px w-16 bg-gold;
+  }
+
+  .dl-row {
+    @apply grid gap-1 border-b border-midnight/[0.08] py-3.5 sm:grid-cols-[minmax(0,15rem)_1fr] sm:gap-6;
+  }
+  .dl-row dt {
+    @apply text-[14.5px] font-semibold text-slate;
+  }
+  .dl-row dd {
+    @apply text-[15.5px] text-charcoal;
+  }
+  .unverified {
+    @apply italic text-slate;
+  }
+}
+
+/* Kolam drawing: one orchestrated reveal on first load */
+.kolam-line {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: kolam-draw 2.6s cubic-bezier(0.65, 0, 0.35, 1) 0.2s forwards;
+}
+.kolam-dot {
+  opacity: 0;
+  animation: kolam-dot 0.6s ease-out forwards;
+}
+@keyframes kolam-draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+@keyframes kolam-dot {
+  to {
+    opacity: 1;
+  }
+}
+
+/* Gentle accordion */
+details > summary {
+  list-style: none;
+  cursor: pointer;
+}
+details > summary::-webkit-details-marker {
+  display: none;
+}
+details .acc-icon {
+  transition: transform 0.2s ease;
+}
+details[open] .acc-icon {
+  transform: rotate(45deg);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-delay: 0ms !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+  .kolam-line {
+    stroke-dashoffset: 0;
+  }
+  .kolam-dot {
+    opacity: 1;
+  }
+}
+
+@media print {
+  header,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+}

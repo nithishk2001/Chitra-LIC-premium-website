@@ -1,0 +1,397 @@
+[
+  {
+    "id": "bima-shree",
+    "name": "LIC's Bima Shree",
+    "planNo": "748",
+    "uin": "512N316V03",
+    "src": 16,
+    "category": "individual",
+    "subcategory": "money-back",
+    "productType": "Par, Non-Linked, Life, Individual, Savings Plan",
+    "summary": "A money-back plan designed for high net-worth individuals, with two survival payouts near the end of the term, Guaranteed Additions during the premium term and a lump sum at maturity.",
+    "summaryTa": "அதிக நிகர மதிப்புள்ளவர்களுக்கான மணி-பேக் திட்டம். காலத்தின் இறுதிப் பகுதியில் இரண்டு இடைக்காலத் தொகைகள், உறுதியான கூடுதல் தொகை, முதிர்வில் ஒரு தொகை.",
+    "audience": ["Higher-income savers who want planned payouts plus a maturity amount"],
+    "keyFeatures": [
+      "Minimum Basic Sum Assured of Rs. 10 lakh",
+      "Policy terms of 14, 16, 18, 20, 24 or 28 years; premiums for policy term minus 4 years",
+      "Two survival payouts (e.g. 30% of BSA at the 10th and 12th anniversaries for a 14-year term)",
+      "Guaranteed Additions during the premium paying term; Loyalty Addition may apply"
+    ],
+    "eligibility": {
+      "minEntryAge": "8 years (completed)",
+      "maxEntryAge": "41 to 55 years (nearer birthday), depending on policy term",
+      "maturityAge": "Maximum 69 years (nearer birthday)",
+      "minSumAssured": "Rs. 10,00,000",
+      "maxSumAssured": "No limit",
+      "policyTerm": "14, 16, 18, 20, 24 or 28 years",
+      "premiumPaymentTerm": "Policy term minus 4 years",
+      "premiumFrequency": "Please confirm with LIC."
+    },
+    "benefits": {
+      "death": "First five policy years: Sum Assured on Death with accrued Guaranteed Additions. After five years: also Loyalty Addition, if any. Not less than 105% of total premiums paid.",
+      "maturity": "Lump sum on maturity as per the brochure, with accrued Guaranteed Additions and Loyalty Addition, if any.",
+      "survival": "Fixed percentage of Basic Sum Assured on two anniversaries: 14 yrs — 30% at 10th & 12th; 16 yrs — 35% at 12th & 14th; 18 yrs — 40% at 14th & 16th; 20 yrs — 45% at 16th & 18th; 24 yrs — 45% at 20th & 22nd; 28 yrs — 45% on two anniversaries (see brochure).",
+      "guaranteed": "Guaranteed Additions during the premium paying term; survival benefit percentages.",
+      "nonGuaranteed": "Loyalty Addition, if any, depends on LIC's declaration and is not guaranteed."
+    },
+    "loan": "Available after the first policy year, provided one full year's premium has been paid.",
+    "surrender": "Please confirm with LIC.",
+    "exclusions": ["Suicide exclusion applies as per the policy document."]
+  },
+  {
+    "id": "new-money-back-plan-20-years",
+    "name": "LIC's New Money Back Plan - 20 Years",
+    "planNo": "720",
+    "uin": "512N280V03",
+    "src": 17,
+    "category": "individual",
+    "subcategory": "money-back",
+    "productType": "Par, Non-Linked, Life, Individual, Savings Plan",
+    "summary": "A with-profits money-back plan that returns 20% of the Basic Sum Assured at the end of the 5th, 10th and 15th years, and 40% plus bonuses at maturity.",
+    "summaryTa": "5, 10, 15ஆம் ஆண்டு முடிவில் அடிப்படைத் தொகையில் 20% திரும்பக் கிடைக்கும்; முதிர்வில் 40% மற்றும் போனஸ் கிடைக்கும் மணி-பேக் திட்டம்.",
+    "audience": ["Families with planned expenses every few years"],
+    "keyFeatures": [
+      "20-year policy, 15 years of premium payment",
+      "Survival benefits of 20% of BSA at years 5, 10 and 15",
+      "Full death cover throughout the term regardless of survival payouts",
+      "Participates in profits"
+    ],
+    "eligibility": {
+      "minEntryAge": "13 years (completed)",
+      "maxEntryAge": "50 years (nearer birthday)",
+      "maturityAge": "Maximum 70 years (nearer birthday)",
+      "minSumAssured": "Rs. 2,00,000",
+      "maxSumAssured": "No limit",
+      "policyTerm": "20 years",
+      "premiumPaymentTerm": "15 years",
+      "premiumFrequency": "Please confirm with LIC."
+    },
+    "benefits": {
+      "death": "Sum Assured on Death with vested Simple Reversionary Bonuses and Final Additional Bonus, if any; not less than 105% of total premiums paid.",
+      "maturity": "40% of Basic Sum Assured with vested Simple Reversionary Bonuses and Final Additional Bonus, if any.",
+      "survival": "20% of Basic Sum Assured at the end of the 5th, 10th and 15th policy years.",
+      "guaranteed": "Survival benefits and Sum Assured on Maturity for an in-force policy.",
+      "nonGuaranteed": "Bonuses are not guaranteed."
+    },
+    "loan": "Available after the first policy year, provided one full year's premium has been paid.",
+    "surrender": "Please confirm with LIC.",
+    "exclusions": ["Suicide exclusion applies as per the policy document."]
+  },
+  {
+    "id": "new-money-back-plan-25-years",
+    "name": "LIC's New Money Back Plan - 25 Years",
+    "planNo": "721",
+    "uin": "512N278V03",
+    "src": 18,
+    "category": "individual",
+    "subcategory": "money-back",
+    "productType": "Par, Non-Linked, Life, Individual, Savings Plan",
+    "summary": "A with-profits money-back plan returning 15% of the Basic Sum Assured at the end of the 5th, 10th, 15th and 20th years, and 40% plus bonuses at maturity.",
+    "summaryTa": "5, 10, 15, 20ஆம் ஆண்டு முடிவில் அடிப்படைத் தொகையில் 15% திரும்பக் கிடைக்கும்; முதிர்வில் 40% மற்றும் போனஸ் கிடைக்கும் மணி-பேக் திட்டம்.",
+    "audience": ["Families planning longer-term milestones with periodic payouts"],
+    "keyFeatures": [
+      "25-year policy, 20 years of premium payment",
+      "Survival benefits of 15% of BSA at years 5, 10, 15 and 20",
+      "Participates in profits"
+    ],
+    "eligibility": {
+      "minEntryAge": "13 years (completed)",
+      "maxEntryAge": "45 years (nearer birthday)",
+      "maturityAge": "Maximum 70 years (nearer birthday)",
+      "minSumAssured": "Rs. 2,00,000",
+      "maxSumAssured": "No limit",
+      "policyTerm": "25 years",
+      "premiumPaymentTerm": "20 years",
+      "premiumFrequency": "Please confirm with LIC."
+    },
+    "benefits": {
+      "death": "Sum Assured on Death with vested Simple Reversionary Bonuses and Final Additional Bonus, if any; not less than 105% of total premiums paid.",
+      "maturity": "40% of Basic Sum Assured with vested Simple Reversionary Bonuses and Final Additional Bonus, if any.",
+      "survival": "15% of Basic Sum Assured at the end of the 5th, 10th, 15th and 20th policy years.",
+      "guaranteed": "Survival benefits and Sum Assured on Maturity for an in-force policy.",
+      "nonGuaranteed": "Bonuses are not guaranteed."
+    },
+    "loan": "Available after the first policy year, provided one full year's premium has been paid.",
+    "surrender": "Please confirm with LIC.",
+    "exclusions": ["Suicide exclusion applies as per the policy document."]
+  },
+  {
+    "id": "new-childrens-money-back-plan",
+    "name": "LIC's New Children's Money Back Plan",
+    "planNo": "732",
+    "uin": "512N296V03",
+    "src": 19,
+    "category": "individual",
+    "subcategory": "money-back",
+    "goalsExtra": ["child"],
+    "tags": ["child"],
+    "productType": "Par, Non-Linked, Life, Individual, Savings Plan",
+    "summary": "A with-profits children's plan that pays 20% of the Basic Sum Assured when the child reaches 18, 20 and 22, with maturity at age 25.",
+    "summaryTa": "குழந்தைக்கு 18, 20, 22 வயதில் அடிப்படைத் தொகையில் 20% வழங்கி, 25 வயதில் முதிர்வடையும் குழந்தைகள் மணி-பேக் திட்டம்.",
+    "audience": ["Parents of children aged 0 to 12 planning education and marriage costs"],
+    "keyFeatures": [
+      "Life cover on the child; policy matures when the child is 25",
+      "Survival benefits of 20% of BSA at ages 18, 20 and 22",
+      "Premium Waiver Benefit Rider available on the proposer's life"
+    ],
+    "eligibility": {
+      "minEntryAge": "0 years (last birthday)",
+      "maxEntryAge": "12 years (last birthday)",
+      "maturityAge": "25 years (last birthday)",
+      "minSumAssured": "Rs. 2,00,000",
+      "maxSumAssured": "No limit",
+      "policyTerm": "25 minus age at entry",
+      "premiumPaymentTerm": "Same as policy term",
+      "premiumFrequency": "Please confirm with LIC."
+    },
+    "benefits": {
+      "death": "Sum Assured on Death (higher of Basic Sum Assured or 7 times annualised premium) with vested bonuses; not less than 105% of total premiums paid. If the child is under 8 and dies before risk commences, premiums are returned as per the policy document.",
+      "maturity": "Sum Assured on Maturity with vested Simple Reversionary Bonuses and Final Additional Bonus, if any (see brochure for the percentage).",
+      "survival": "20% of Basic Sum Assured on the policy anniversaries at or after ages 18, 20 and 22.",
+      "guaranteed": "Survival benefits and Sum Assured on Maturity for an in-force policy.",
+      "nonGuaranteed": "Bonuses are not guaranteed."
+    },
+    "loan": "Available after the first policy year, provided one full year's premium has been paid.",
+    "surrender": "Please confirm with LIC.",
+    "exclusions": ["Suicide exclusion applies as per the policy document."],
+    "riskCommencement": "For entry age below 8, risk commences later as defined in the brochure."
+  },
+  {
+    "id": "jeevan-tarun",
+    "name": "LIC's Jeevan Tarun",
+    "planNo": "734",
+    "uin": "512N299V03",
+    "src": 20,
+    "category": "individual",
+    "subcategory": "money-back",
+    "goalsExtra": ["child"],
+    "tags": ["child"],
+    "productType": "Par, Non-Linked, Life, Individual, Savings Plan",
+    "summary": "A with-profits children's plan paying annual survival benefits from age 20 to 24 as per the chosen option, with maturity at age 25.",
+    "summaryTa": "குழந்தைக்கு 20 முதல் 24 வயது வரை ஆண்டுதோறும் தொகை வழங்கி, 25 வயதில் முதிர்வடையும் குழந்தைகள் திட்டம். பல தேர்வுகள் உண்டு.",
+    "audience": ["Parents planning a child's education and early-adult expenses"],
+    "keyFeatures": [
+      "Premiums paid until the child is 20; policy matures at 25",
+      "Choice of survival benefit options (percentages differ by option)",
+      "Premium Waiver Benefit Rider available on the proposer's life"
+    ],
+    "eligibility": {
+      "minEntryAge": "30 days (completed)",
+      "maxEntryAge": "12 years (last birthday)",
+      "maturityAge": "25 years (last birthday)",
+      "minSumAssured": "Rs. 2,00,000",
+      "maxSumAssured": "No limit",
+      "policyTerm": "25 minus age at entry",
+      "premiumPaymentTerm": "20 minus age at entry",
+      "premiumFrequency": "Please confirm with LIC."
+    },
+    "benefits": {
+      "death": "Sum Assured on Death with vested Simple Reversionary Bonuses and Final Additional Bonus, if any; not less than 105% of total premiums paid. Before risk commencement (entry age below 8): return of total premiums paid.",
+      "maturity": "As per the option chosen, with vested bonuses. Please confirm the exact percentage with LIC.",
+      "survival": "A fixed percentage of Basic Sum Assured on the anniversary at age 20 and each of the next four anniversaries, depending on the option chosen.",
+      "guaranteed": "Survival benefit percentages for the chosen option.",
+      "nonGuaranteed": "Bonuses are not guaranteed."
+    },
+    "loan": "Available after the first policy year, provided one full year's premium has been paid.",
+    "surrender": "Please confirm with LIC.",
+    "exclusions": ["Suicide exclusion applies as per the policy document."]
+  },
+  {
+    "id": "jeevan-umang",
+    "name": "LIC's Jeevan Umang",
+    "planNo": "745",
+    "uin": "512N312V03",
+    "src": 62,
+    "category": "individual",
+    "subcategory": "whole-life",
+    "goalsExtra": ["retire"],
+    "productType": "Par, Non-Linked, Individual, Savings, Whole Life Insurance Plan",
+    "summary": "A with-profits whole life plan with cover to age 100. After the premium term, it pays 8% of the Basic Sum Assured every year, plus a maturity amount at 100.",
+    "summaryTa": "100 வயது வரை காப்பீடு தரும் லாபப் பங்கு முழு ஆயுள் திட்டம். பிரீமியம் காலம் முடிந்ததும் ஒவ்வொரு ஆண்டும் அடிப்படைத் தொகையில் 8% கிடைக்கும்.",
+    "audience": ["People who want lifelong cover with yearly income after a saving phase", "Parents starting a long-term plan for a child"],
+    "keyFeatures": [
+      "Whole life cover up to age 100",
+      "Annual survival benefit of 8% of Basic Sum Assured from the end of the premium paying term",
+      "Premium paying term of 15, 20, 25 or 30 years",
+      "Participates in profits"
+    ],
+    "eligibility": {
+      "minEntryAge": "30 days (PPT 20/25/30) or 3 years (PPT 15), completed",
+      "maxEntryAge": "55 (PPT 15), 50 (PPT 20), 45 (PPT 25), 40 (PPT 30) years, nearer birthday",
+      "maturityAge": "100 years",
+      "minSumAssured": "Rs. 2,00,000",
+      "maxSumAssured": "No limit",
+      "policyTerm": "100 minus age at entry",
+      "premiumPaymentTerm": "15, 20, 25 or 30 years",
+      "premiumFrequency": "Please confirm with LIC."
+    },
+    "benefits": {
+      "death": "Sum Assured on Death (higher of 7 times annualised premium or Basic Sum Assured) with vested Simple Reversionary Bonuses and Final Additional Bonus, if any. Before risk commencement: return of premiums without interest.",
+      "maturity": "Sum Assured on Maturity with vested bonuses at age 100.",
+      "survival": "8% of Basic Sum Assured every year from the end of the premium paying term while the life assured survives.",
+      "guaranteed": "Annual survival benefit of 8% of BSA; Sum Assured on Death and Maturity.",
+      "nonGuaranteed": "Bonuses are not guaranteed."
+    },
+    "loan": "Available after the first policy year, provided one full year's premium has been paid.",
+    "surrender": "Please confirm with LIC.",
+    "exclusions": ["Suicide exclusion applies as per the policy document."]
+  },
+  {
+    "id": "jeevan-utsav",
+    "name": "LIC's Jeevan Utsav",
+    "planNo": "771",
+    "uin": "512N363V02",
+    "src": 63,
+    "category": "individual",
+    "subcategory": "whole-life",
+    "goalsExtra": ["retire"],
+    "productType": "Non-Par, Non-Linked, Individual, Savings, Whole Life Insurance Plan",
+    "summary": "A guaranteed whole life plan that pays 10% of the Basic Sum Assured every year (Regular or Flexi Income) after a waiting period, with lifelong cover.",
+    "summaryTa": "உறுதியான முழு ஆயுள் திட்டம். காத்திருப்புக் காலத்துக்குப் பின் ஒவ்வொரு ஆண்டும் அடிப்படைத் தொகையில் 10% வருமானம் (வழக்கமான அல்லது நெகிழ்வு), வாழ்நாள் பாதுகாப்பு.",
+    "audience": ["People who want lifelong guaranteed income and cover"],
+    "keyFeatures": [
+      "Option I: Regular Income Benefit of 10% of BSA each year",
+      "Option II: Flexi Income Benefit of 10% of BSA, which may be left to accumulate",
+      "Guaranteed Additions of Rs. 40 per thousand BSA during the premium paying term",
+      "Premium paying term from 5 to 16 years"
+    ],
+    "eligibility": {
+      "minEntryAge": "30 days to 8 years (completed), depending on PPT",
+      "maxEntryAge": "59 to 65 years (nearer birthday), depending on PPT",
+      "maturityAge": "Please confirm with LIC.",
+      "minSumAssured": "Rs. 5,00,000",
+      "maxSumAssured": "No limit, subject to underwriting",
+      "policyTerm": "Whole life",
+      "premiumPaymentTerm": "5 to 16 years (premium ceasing age up to 75)",
+      "premiumFrequency": "Please confirm with LIC."
+    },
+    "benefits": {
+      "death": "Sum Assured on Death (higher of Basic Sum Assured or 7 times annualised premium) with accrued Guaranteed Additions; not less than 105% of total premiums paid.",
+      "maturity": "Please confirm with LIC.",
+      "survival": "Regular Income Benefit or Flexi Income Benefit of 10% of Basic Sum Assured each year, starting from the year specified in the brochure.",
+      "guaranteed": "Income benefits and Guaranteed Additions of Rs. 40 per thousand BSA during the PPT (non-par).",
+      "nonGuaranteed": "None."
+    },
+    "loan": "Available after the first policy year, provided one full year's premium has been paid.",
+    "surrender": "Please confirm with LIC.",
+    "exclusions": ["Suicide exclusion applies as per the policy document."]
+  },
+  {
+    "id": "jeevan-utsav-single-premium",
+    "name": "LIC's Jeevan Utsav Single Premium",
+    "planNo": "883",
+    "uin": "512N392V01",
+    "src": 64,
+    "category": "individual",
+    "subcategory": "whole-life",
+    "goalsExtra": ["retire"],
+    "tags": ["single-premium"],
+    "productType": "Non-Par, Non-Linked, Individual, Savings, Whole Life Insurance Plan",
+    "summary": "A single-premium whole life plan with Guaranteed Additions for a chosen period of 7 to 17 years, followed by a yearly income of 10% of the Basic Sum Assured.",
+    "summaryTa": "ஒரே முறை பிரீமியம் செலுத்தும் முழு ஆயுள் திட்டம். 7–17 ஆண்டுகள் உறுதியான கூடுதல் தொகை, பின்னர் ஆண்டுதோறும் அடிப்படைத் தொகையில் 10% வருமானம்.",
+    "audience": ["People with a lump sum who want lifelong guaranteed income and cover"],
+    "keyFeatures": [
+      "Single premium; cover to age 100",
+      "Guaranteed Additions of Rs. 40 per thousand BSA during the chosen Guaranteed Addition Period (7–17 years)",
+      "Regular Income Benefit or Flexi Income Benefit of 10% of BSA"
+    ],
+    "eligibility": {
+      "minEntryAge": "30 days to 10 years (completed), depending on Guaranteed Addition Period",
+      "maxEntryAge": "65 years (nearer birthday)",
+      "maturityAge": "100 years (nearer birthday)",
+      "minSumAssured": "Rs. 5,00,000",
+      "maxSumAssured": "No limit, subject to underwriting",
+      "policyTerm": "100 minus age at entry",
+      "premiumPaymentTerm": "Single premium",
+      "premiumFrequency": "Single premium only"
+    },
+    "benefits": {
+      "death": "Sum Assured on Death (higher of Basic Sum Assured or 1.25 times tabular single premium) with accrued Guaranteed Additions, plus any unwithdrawn Flexi Income. Before risk commencement (entry below 8): single premium refunded without interest.",
+      "maturity": "Please confirm with LIC.",
+      "survival": "Regular Income Benefit of 10% of BSA each year from the year specified in the brochure, or Flexi Income Benefit.",
+      "guaranteed": "Guaranteed Additions and income benefits (non-par).",
+      "nonGuaranteed": "None."
+    },
+    "loan": "Available after 3 months from policy issue or after the free-look period, whichever is later.",
+    "surrender": "Please confirm with LIC.",
+    "exclusions": ["Suicide exclusion applies as per the policy document."]
+  },
+  {
+    "id": "micro-bachat",
+    "name": "LIC's Micro Bachat",
+    "planNo": "751",
+    "uin": "512N329V03",
+    "src": 14,
+    "category": "micro",
+    "subcategory": "micro-savings",
+    "productType": "Par, Non-Linked, Individual, Savings, Life Micro Insurance Plan",
+    "summary": "A micro insurance savings plan with cover of Rs. 1 lakh to Rs. 2 lakh, available without a medical examination for standard healthy lives.",
+    "summaryTa": "மருத்துவப் பரிசோதனை இல்லாமல், ரூ.1 லட்சம் முதல் ரூ.2 லட்சம் வரை காப்பீடு தரும் சிறு காப்பீட்டு சேமிப்புத் திட்டம்.",
+    "audience": ["Families with modest incomes who want a small savings policy"],
+    "keyFeatures": [
+      "Basic Sum Assured Rs. 1 lakh to Rs. 2 lakh (total across all versions)",
+      "No medical examination for standard healthy lives",
+      "Loyalty Addition, if declared, after five years",
+      "Accident Benefit and Accidental Death & Disability Benefit Riders available"
+    ],
+    "eligibility": {
+      "minEntryAge": "18 years (completed)",
+      "maxEntryAge": "55 years (nearer birthday)",
+      "maturityAge": "Maximum 70 years (nearer birthday)",
+      "minSumAssured": "Rs. 1,00,000",
+      "maxSumAssured": "Rs. 2,00,000 per life",
+      "policyTerm": "10 to 15 years",
+      "premiumPaymentTerm": "Same as policy term",
+      "premiumFrequency": "Please confirm with LIC."
+    },
+    "benefits": {
+      "death": "First five years: Sum Assured on Death (higher of 7 times annualised premium or Basic Sum Assured). After five years: plus Loyalty Addition, if any. Not less than 105% of total premiums paid.",
+      "maturity": "Basic Sum Assured with Loyalty Addition, if any.",
+      "survival": "No periodic survival benefit.",
+      "guaranteed": "Sum Assured on Maturity and Sum Assured on Death.",
+      "nonGuaranteed": "Loyalty Addition is not guaranteed."
+    },
+    "loan": "Available after the first policy year, provided one full year's premium has been paid.",
+    "surrender": "Please confirm with LIC.",
+    "exclusions": ["Suicide exclusion applies as per the policy document."]
+  },
+  {
+    "id": "jan-suraksha",
+    "name": "LIC's Jan Suraksha",
+    "planNo": "880",
+    "uin": "512N388V01",
+    "src": 15,
+    "category": "micro",
+    "subcategory": "micro-savings",
+    "productType": "Non-Par, Non-Linked, Individual, Savings, Life Micro Insurance Plan",
+    "summary": "A non-par micro insurance savings plan with cover of Rs. 1 lakh to Rs. 2 lakh and Guaranteed Additions of 4% of annualised premiums paid each year.",
+    "summaryTa": "ரூ.1 லட்சம் முதல் ரூ.2 லட்சம் வரை காப்பீடு, ஆண்டுதோறும் செலுத்திய பிரீமியத்தில் 4% உறுதியான கூடுதல் தொகை தரும் சிறு காப்பீட்டுத் திட்டம்.",
+    "audience": ["Families with modest incomes who want guaranteed small savings with cover"],
+    "keyFeatures": [
+      "Basic Sum Assured Rs. 1 lakh to Rs. 2 lakh per life",
+      "No medical examination for standard healthy lives",
+      "Guaranteed Additions of 4% of total annualised premiums paid, each year",
+      "Policy term 12 to 20 years; premiums for policy term minus 5 years"
+    ],
+    "eligibility": {
+      "minEntryAge": "18 years (completed)",
+      "maxEntryAge": "55 years (nearer birthday); 53 through POSP-LI/CPSC-SPV",
+      "maturityAge": "Maximum 70 years (65 through POSP-LI/CPSC-SPV), nearer birthday",
+      "minSumAssured": "Rs. 1,00,000",
+      "maxSumAssured": "Rs. 2,00,000 per life",
+      "policyTerm": "12 to 20 years",
+      "premiumPaymentTerm": "Policy term minus 5 years",
+      "premiumFrequency": "Please confirm with LIC."
+    },
+    "benefits": {
+      "death": "Sum Assured on Death (higher of 7 times annualised premium or Basic Sum Assured) with accrued Guaranteed Additions; not less than 105% of total premiums paid.",
+      "maturity": "Basic Sum Assured with accrued Guaranteed Additions.",
+      "survival": "No periodic survival benefit.",
+      "guaranteed": "Guaranteed Additions of 4% of annualised premiums paid; all benefits guaranteed (non-par).",
+      "nonGuaranteed": "None."
+    },
+    "loan": "Available after the first policy year, provided one full year's premium has been paid.",
+    "surrender": "Please confirm with LIC.",
+    "exclusions": ["Suicide exclusion applies as per the policy document."]
+  }
+]

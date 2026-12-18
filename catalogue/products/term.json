@@ -1,0 +1,330 @@
+[
+  {
+    "id": "new-tech-term",
+    "name": "LIC's New Tech-Term",
+    "planNo": "954",
+    "uin": "512N351V02",
+    "src": 54,
+    "category": "individual",
+    "subcategory": "term",
+    "productType": "Non-Par, Non-Linked, Life, Individual, Pure Risk Plan",
+    "channel": "Online only, directly through licindia.in",
+    "summary": "An online-only pure term plan that pays a death benefit to the family if the life assured dies during the policy term. There is no maturity benefit.",
+    "summaryTa": "இணையத்தில் மட்டும் வாங்கக்கூடிய தூய டேர்ம் காப்பீடு. பாலிசி காலத்தில் காப்பீட்டாளர் மரணமடைந்தால் குடும்பத்துக்கு மரணப் பலன் கிடைக்கும். முதிர்வுத் தொகை இல்லை.",
+    "audience": ["Earning members who want high life cover at a lower cost", "People comfortable buying a policy online"],
+    "keyFeatures": [
+      "Two death benefit options: Level Sum Assured and Increasing Sum Assured",
+      "Single, Regular or Limited premium payment",
+      "Option to receive the death benefit in instalments",
+      "Special rates for women and a high sum assured rebate",
+      "Separate non-smoker and smoker premium rates (non-smoker rates based on a urinary cotinine test)",
+      "Accident Benefit Rider available for an additional premium"
+    ],
+    "eligibility": {
+      "minEntryAge": "18 years (last birthday)",
+      "maxEntryAge": "65 years (last birthday)",
+      "maturityAge": "Maximum 80 years (last birthday)",
+      "minSumAssured": "Rs. 50,00,000",
+      "maxSumAssured": "No limit, subject to LIC's underwriting decision",
+      "policyTerm": "10 to 40 years (Increasing Sum Assured option has lower maximums for some age and sum assured bands)",
+      "premiumPaymentTerm": "Regular: same as policy term; Limited: policy term minus 5 or minus 10 years; Single premium",
+      "premiumFrequency": "Please confirm with LIC."
+    },
+    "benefits": {
+      "death": "Sum Assured on Death. For regular/limited premium: highest of 7 times annualised premium, 105% of total premiums paid, or the absolute amount assured. For single premium: higher of 125% of single premium or the absolute amount assured.",
+      "maturity": "No maturity benefit.",
+      "survival": "No survival benefit.",
+      "guaranteed": "Death benefit is fixed as per the chosen option (non-par plan).",
+      "nonGuaranteed": "None. The plan does not participate in profits."
+    },
+    "loan": "Not available.",
+    "surrender": "No surrender value. Under single and limited premium policies, an Unexpired Risk Premium Value may be payable on surrender.",
+    "riders": ["accident-benefit-rider"],
+    "exclusions": ["Suicide within 12 months of risk commencement or revival: 80% of premiums paid (regular/limited) is payable, as per the policy document."]
+  },
+  {
+    "id": "digi-term",
+    "name": "LIC's Digi Term",
+    "planNo": "876",
+    "uin": "512N356V02",
+    "src": 50,
+    "category": "individual",
+    "subcategory": "term",
+    "productType": "Non-Par, Non-Linked, Life, Individual, Pure Risk Plan",
+    "channel": "Online only",
+    "summary": "An online pure term plan for ages 18 to 45 with a choice of level or increasing cover. It pays a death benefit during the term and has no maturity benefit.",
+    "summaryTa": "18 முதல் 45 வயதினருக்கான இணையவழி தூய டேர்ம் காப்பீடு. சமநிலை அல்லது அதிகரிக்கும் காப்பீட்டுத் தொகையைத் தேர்வு செய்யலாம். முதிர்வுத் தொகை இல்லை.",
+    "audience": ["Younger earners who prefer buying online", "Families who need a large cover amount"],
+    "keyFeatures": [
+      "Level Sum Assured or Increasing Sum Assured option",
+      "Regular, Limited (10 or 15 years) or Single premium",
+      "Special rates for women and a high sum assured rebate"
+    ],
+    "eligibility": {
+      "minEntryAge": "18 years (last birthday)",
+      "maxEntryAge": "45 years (last birthday)",
+      "maturityAge": "Minimum 33, maximum 75 years (last birthday)",
+      "minSumAssured": "Rs. 50,00,000",
+      "maxSumAssured": "Rs. 5,00,00,000 (higher amounts on a case-to-case basis under underwriting)",
+      "policyTerm": "Minimum 15 years (20 years for Limited Premium of 15 years); maximum 40 years under Level Sum Assured",
+      "premiumPaymentTerm": "Regular, Limited 10 years, Limited 15 years, or Single",
+      "premiumFrequency": "Please confirm with LIC."
+    },
+    "benefits": {
+      "death": "Sum Assured on Death. Regular/limited: highest of 7 times annualised premium, 105% of total premiums paid, or absolute amount assured. Single: higher of 125% of single premium or absolute amount assured. Under Increasing Sum Assured, the amount rises by 10% of Basic Sum Assured each year from year 6 to 15, up to twice the Basic Sum Assured.",
+      "maturity": "No maturity benefit.",
+      "survival": "No survival benefit.",
+      "guaranteed": "Death benefit as per the chosen option (non-par plan).",
+      "nonGuaranteed": "None."
+    },
+    "loan": "Not available.",
+    "surrender": "No surrender value. Unexpired Risk Premium Value may be payable for single and limited premium policies.",
+    "riders": [],
+    "exclusions": ["Suicide within 12 months of risk commencement or revival: 80% of premiums paid (regular/limited), as per the policy document."]
+  },
+  {
+    "id": "yuva-term",
+    "name": "LIC's Yuva Term",
+    "planNo": "875",
+    "uin": "512N355V02",
+    "src": 53,
+    "category": "individual",
+    "subcategory": "term",
+    "productType": "Non-Par, Non-Linked, Life, Individual, Pure Risk Plan",
+    "channel": "Offline through licensed agents, corporate agents, brokers and insurance marketing firms",
+    "summary": "The offline counterpart of Digi Term for ages 18 to 45. Pure life protection with a choice of level or increasing cover and no maturity benefit.",
+    "summaryTa": "18 முதல் 45 வயதினருக்கான, முகவர் மூலம் வாங்கக்கூடிய தூய டேர்ம் காப்பீடு. சமநிலை அல்லது அதிகரிக்கும் காப்பீட்டுத் தொகை. முதிர்வுத் தொகை இல்லை.",
+    "audience": ["Younger earners with dependants", "People who prefer an agent-assisted purchase"],
+    "keyFeatures": [
+      "Level Sum Assured or Increasing Sum Assured option",
+      "Regular, Limited (10 or 15 years) or Single premium",
+      "Bought through an agent or other intermediary"
+    ],
+    "eligibility": {
+      "minEntryAge": "18 years (last birthday)",
+      "maxEntryAge": "45 years (last birthday)",
+      "maturityAge": "Minimum 33, maximum 75 years (last birthday)",
+      "minSumAssured": "Rs. 50,00,000",
+      "maxSumAssured": "Rs. 5,00,00,000 (higher amounts on a case-to-case basis under underwriting)",
+      "policyTerm": "Minimum 15 years (20 years for Limited Premium of 15 years); maximum 40 years under Level Sum Assured",
+      "premiumPaymentTerm": "Regular, Limited 10 years, Limited 15 years, or Single",
+      "premiumFrequency": "Please confirm with LIC."
+    },
+    "benefits": {
+      "death": "Sum Assured on Death. Regular/limited: highest of 7 times annualised premium, 105% of total premiums paid, or absolute amount assured. Single: higher of 125% of single premium or absolute amount assured.",
+      "maturity": "No maturity benefit.",
+      "survival": "No survival benefit.",
+      "guaranteed": "Death benefit is guaranteed and fixed irrespective of actual experience (non-par).",
+      "nonGuaranteed": "None. Not entitled to bonus."
+    },
+    "loan": "Not available.",
+    "surrender": "No surrender value. Unexpired Risk Premium Value may be payable for single and limited premium policies.",
+    "riders": [],
+    "exclusions": ["Suicide within 12 months of risk commencement or revival: 80% of premiums paid (regular/limited), as per the policy document."]
+  },
+  {
+    "id": "saral-jeevan-bima",
+    "name": "LIC's Saral Jeevan Bima",
+    "planNo": "859",
+    "uin": "512N341V01",
+    "src": 55,
+    "brochureOverride": "https://licindia.in/documents/20121/1319704/LIC+Saral+Jeevan+Bima_Sales+Brochure_30032026-ENG.pdf",
+    "category": "individual",
+    "subcategory": "term",
+    "productType": "Non-Linked, Non-Par, Individual, Pure Risk Premium Life Insurance Plan",
+    "channel": "Offline through intermediaries and online through licindia.in",
+    "summary": "A standard, simple term plan with cover from Rs. 5 lakh to Rs. 25 lakh. Only accidental death is covered during the first 45 days (waiting period).",
+    "summaryTa": "ரூ.5 லட்சம் முதல் ரூ.25 லட்சம் வரை காப்பீடு தரும் எளிய டேர்ம் திட்டம். முதல் 45 நாட்கள் காத்திருப்புக் காலத்தில் விபத்து மரணத்துக்கு மட்டுமே காப்பீடு.",
+    "audience": ["People who need a modest, easy-to-understand term cover"],
+    "keyFeatures": [
+      "45-day waiting period: only accidental death covered; otherwise 100% of premiums received is refunded",
+      "Regular, Limited (5 or 10 years) or Single premium",
+      "Yearly, half-yearly or monthly (ECS/NACH only) modes"
+    ],
+    "eligibility": {
+      "minEntryAge": "18 years (last birthday)",
+      "maxEntryAge": "65 years (last birthday)",
+      "maturityAge": "Maximum 70 years (last birthday)",
+      "minSumAssured": "Rs. 5,00,000",
+      "maxSumAssured": "Rs. 25,00,000 per life (in multiples of Rs. 50,000)",
+      "policyTerm": "5 to 40 years",
+      "premiumPaymentTerm": "Regular: same as policy term; Limited: 5 or 10 years; Single",
+      "premiumFrequency": "Yearly, Half-yearly, Monthly (ECS/NACH only), or Single"
+    },
+    "benefits": {
+      "death": "After the 45-day waiting period: regular/limited premium — highest of 10 times annualised premium, 105% of premiums paid, or Basic Sum Assured; single premium — higher of 125% of single premium or Basic Sum Assured.",
+      "maturity": "No maturity benefit.",
+      "survival": "No survival benefit.",
+      "guaranteed": "Death benefit as defined above (non-par).",
+      "nonGuaranteed": "None."
+    },
+    "loan": "Please confirm with LIC.",
+    "surrender": "Please confirm with LIC.",
+    "riders": [],
+    "exclusions": ["Death other than by accident within the 45-day waiting period: only 100% of premiums received is paid.", "Suicide exclusion applies as per the policy document."],
+    "gracePeriod": "30 days for yearly/half-yearly, 15 days for monthly premiums"
+  },
+  {
+    "id": "bima-kavach",
+    "name": "LIC's Bima Kavach",
+    "planNo": "887",
+    "uin": "512N360V01",
+    "src": 56,
+    "category": "individual",
+    "subcategory": "term",
+    "productType": "Non-Par, Non-Linked, Life, Individual, Pure Risk Plan",
+    "channel": "Offline through intermediaries and online through licindia.in",
+    "summary": "A high-cover term plan starting at Rs. 2 crore, with cover possible up to age 100 and an optional Life Stage Option to raise cover at key life events.",
+    "summaryTa": "ரூ.2 கோடியிலிருந்து தொடங்கும் அதிக காப்பீட்டுத் தொகை கொண்ட டேர்ம் திட்டம். 100 வயது வரை காப்பீடு பெறலாம். வாழ்க்கை நிகழ்வுகளில் காப்பீட்டை உயர்த்தும் வசதி உண்டு.",
+    "audience": ["High-income earners needing very large life cover", "People wanting cover till late in life"],
+    "keyFeatures": [
+      "Level Sum Assured or Increasing Sum Assured option",
+      "Life Stage Option to increase Basic Sum Assured at defined life events",
+      "Option to receive the death benefit in instalments over 5, 10 or 15 years",
+      "Single, Limited (5, 10, 15 years) or Regular premium"
+    ],
+    "eligibility": {
+      "minEntryAge": "18 years (last birthday)",
+      "maxEntryAge": "65 years (last birthday); above 60 considered case-to-case",
+      "maturityAge": "Minimum 28, maximum 100 years (last birthday)",
+      "minSumAssured": "Rs. 2,00,00,000",
+      "maxSumAssured": "No limit, subject to underwriting policy",
+      "policyTerm": "Minimum 10 years (15 or 20 for Limited 10/15); maximum 82 years, subject to maturity age of 100",
+      "premiumPaymentTerm": "Single; Limited 5, 10 or 15 years; Regular (same as policy term)",
+      "premiumFrequency": "Please confirm with LIC."
+    },
+    "benefits": {
+      "death": "Sum Assured on Death. Regular/limited: highest of 7 times annualised premium, 105% of total premiums paid, or absolute amount assured. Single: higher of 125% of single premium or absolute amount assured.",
+      "maturity": "No maturity benefit.",
+      "survival": "No survival benefit.",
+      "guaranteed": "Death benefit is guaranteed and fixed irrespective of actual experience (non-par).",
+      "nonGuaranteed": "None."
+    },
+    "loan": "Not available.",
+    "surrender": "No surrender value. Unexpired Risk Premium Value may be payable for single and limited premium policies.",
+    "riders": [],
+    "exclusions": ["Suicide within 12 months of risk commencement or revival: 80% of premiums paid (regular/limited), as per the policy document."]
+  },
+  {
+    "id": "jeevan-raksha",
+    "name": "LIC's Jeevan Raksha",
+    "planNo": "894",
+    "uin": "512N368V01",
+    "src": 57,
+    "category": "individual",
+    "subcategory": "term",
+    "productType": "Non-Par, Non-Linked, Life, Individual, Pure Risk Plan",
+    "channel": "Offline through intermediaries and online through licindia.in",
+    "summary": "A smaller-ticket term plan with cover from Rs. 5 lakh to Rs. 24 lakh, for ages 18 to 45, with cover ending by age 60.",
+    "summaryTa": "ரூ.5 லட்சம் முதல் ரூ.24 லட்சம் வரை காப்பீடு தரும் சிறிய டேர்ம் திட்டம். 18 முதல் 45 வயது வரை சேரலாம்; 60 வயதுக்குள் காப்பீடு முடியும்.",
+    "audience": ["Young earners who need affordable basic life cover"],
+    "keyFeatures": [
+      "Basic Sum Assured Rs. 5 lakh to Rs. 24 lakh per life",
+      "Single, Limited (10 or 15 years) or Regular premium",
+      "Minimum instalment premium Rs. 2,000",
+      "Accident Benefit Rider available under regular/limited premium"
+    ],
+    "eligibility": {
+      "minEntryAge": "18 years (last birthday)",
+      "maxEntryAge": "45 years (last birthday)",
+      "maturityAge": "Minimum 33, maximum 60 years (last birthday)",
+      "minSumAssured": "Rs. 5,00,000",
+      "maxSumAssured": "Rs. 24,00,000 (total across all policies under this plan)",
+      "policyTerm": "Minimum 15 years (20 for Limited 15); maximum 42 years, subject to maturity age of 60",
+      "premiumPaymentTerm": "Single; Limited 10 or 15 years; Regular (same as policy term)",
+      "premiumFrequency": "Please confirm with LIC."
+    },
+    "benefits": {
+      "death": "Regular/limited: higher of 7 times annualised premium or Basic Sum Assured, and not less than 105% of total premiums paid. Single: higher of 125% of single premium or Basic Sum Assured.",
+      "maturity": "No maturity benefit.",
+      "survival": "No survival benefit.",
+      "guaranteed": "Death benefit is guaranteed and fixed (non-par).",
+      "nonGuaranteed": "None."
+    },
+    "loan": "Not available.",
+    "surrender": "No surrender value. Unexpired Risk Premium Value may be payable for single and limited premium policies.",
+    "riders": ["accident-benefit-rider"],
+    "exclusions": ["Suicide within 12 months of risk commencement or revival: 80% of premiums paid (regular/limited), as per the policy document."]
+  },
+  {
+    "id": "digi-credit-life",
+    "name": "LIC's Digi Credit Life",
+    "planNo": "878",
+    "uin": "512N358V01",
+    "src": 51,
+    "category": "individual",
+    "subcategory": "credit-life",
+    "productType": "Non-Par, Non-Linked, Life, Individual, Pure Risk Plan (decreasing term)",
+    "channel": "Online only, through licindia.in",
+    "summary": "An online decreasing term plan meant to protect the family from an outstanding loan. Cover reduces each year as per a Risk Cover Schedule.",
+    "summaryTa": "கடன் சுமையிலிருந்து குடும்பத்தைப் பாதுகாக்கும் இணையவழி குறையும் டேர்ம் காப்பீடு. காப்பீட்டுத் தொகை ஆண்டுதோறும் குறையும்.",
+    "audience": ["Borrowers with a home or other large loan who buy online"],
+    "keyFeatures": [
+      "Cover reduces over the term according to a Risk Cover Schedule",
+      "Choose a schedule interest rate from 6% to 12% (independent of the actual loan rate)",
+      "Single or Limited premium (5, 10 or 15 years)",
+      "Special rates for women; smoker and non-smoker rates"
+    ],
+    "eligibility": {
+      "minEntryAge": "18 years (last birthday)",
+      "maxEntryAge": "45 years (last birthday)",
+      "maturityAge": "Minimum 23, maximum 75 years (last birthday)",
+      "minSumAssured": "Rs. 50,00,000",
+      "maxSumAssured": "Rs. 5,00,00,000 (higher on a case-to-case basis)",
+      "policyTerm": "5 to 30 years (depends on premium payment term)",
+      "premiumPaymentTerm": "Single, or Limited 5, 10 or 15 years",
+      "premiumFrequency": "Please confirm with LIC."
+    },
+    "benefits": {
+      "death": "Sum Assured on Death as per the Risk Cover Schedule. For limited premium, not less than 105% of total premiums paid. The death benefit may be higher or lower than the actual outstanding loan.",
+      "maturity": "No maturity benefit.",
+      "survival": "No survival benefit.",
+      "guaranteed": "Death benefit as per the Risk Cover Schedule (non-par).",
+      "nonGuaranteed": "None."
+    },
+    "loan": "Not available.",
+    "surrender": "No surrender value. Unexpired Risk Premium Value may be payable on surrender.",
+    "riders": [],
+    "exclusions": ["Suicide within 12 months of risk commencement or revival: 80% of premiums paid (limited premium), as per the policy document."]
+  },
+  {
+    "id": "yuva-credit-life",
+    "name": "LIC's Yuva Credit Life",
+    "planNo": "877",
+    "uin": "512N357V01",
+    "src": 52,
+    "category": "individual",
+    "subcategory": "credit-life",
+    "productType": "Non-Par, Non-Linked, Life, Individual, Pure Risk Plan (decreasing term)",
+    "channel": "Offline through intermediaries",
+    "summary": "The offline decreasing term plan for loan protection. Cover reduces as per a Risk Cover Schedule; options apply if the loan is repaid early.",
+    "summaryTa": "முகவர் மூலம் வாங்கக்கூடிய கடன் பாதுகாப்புக்கான குறையும் டேர்ம் காப்பீடு. கடன் முன்கூட்டியே அடைக்கப்பட்டால் தேர்வுகள் உண்டு.",
+    "audience": ["Borrowers aged 18 to 45 with a housing or other sanctioned loan"],
+    "keyFeatures": [
+      "Cover reduces as per a Risk Cover Schedule",
+      "If the loan is repaid early: surrender (Unexpired Risk Premium Value) or continue cover",
+      "Lower minimum cover of Rs. 20 lakh for ages 21–45 where based on a sanctioned loan from approved lenders"
+    ],
+    "eligibility": {
+      "minEntryAge": "18 years (last birthday)",
+      "maxEntryAge": "45 years (last birthday)",
+      "maturityAge": "Minimum 23, maximum 75 years (last birthday)",
+      "minSumAssured": "Rs. 50,00,000 (Rs. 20,00,000 for eligible ages 21–45 backed by an approved sanctioned loan)",
+      "maxSumAssured": "Rs. 5,00,00,000 (higher on a case-to-case basis)",
+      "policyTerm": "5 to 30 years (depends on premium payment term)",
+      "premiumPaymentTerm": "Single, or Limited 5, 10 or 15 years",
+      "premiumFrequency": "Please confirm with LIC."
+    },
+    "benefits": {
+      "death": "Sum Assured on Death as per the Risk Cover Schedule. For limited premium, not less than 105% of total premiums paid.",
+      "maturity": "No maturity benefit.",
+      "survival": "No survival benefit.",
+      "guaranteed": "Death benefit as per the Risk Cover Schedule (non-par).",
+      "nonGuaranteed": "None."
+    },
+    "loan": "Not available.",
+    "surrender": "No surrender value. Unexpired Risk Premium Value may be payable on surrender.",
+    "riders": [],
+    "exclusions": ["Suicide within 12 months of risk commencement or revival: 80% of premiums paid (limited premium), as per the policy document."]
+  }
+]

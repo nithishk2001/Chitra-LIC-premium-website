@@ -1,0 +1,397 @@
+[
+  {
+    "id": "jeevan-akshay-vii",
+    "name": "LIC's Jeevan Akshay-VII",
+    "planNo": "857",
+    "uin": "512N337V07",
+    "src": 22,
+    "category": "pension",
+    "subcategory": "immediate-annuity",
+    "productType": "Non-Par, Non-Linked, Individual, Savings, Immediate Annuity Plan",
+    "summary": "An immediate annuity plan: pay a lump-sum purchase price and receive a pension for life starting right away, with a choice of single or joint life annuity options.",
+    "summaryTa": "ஒரு தொகையைச் செலுத்தியவுடன் உடனே வாழ்நாள் ஓய்வூதியம் தொடங்கும் திட்டம். தனி அல்லது கூட்டு ஆயுள் தேர்வுகள் உண்டு.",
+    "audience": ["Retirees or people nearing retirement with a lump sum", "Those wanting pension income to start immediately"],
+    "keyFeatures": [
+      "Annuity rates guaranteed at inception; annuity paid for life",
+      "Multiple annuity options, including life annuity, guaranteed periods (5/10/15/20 years) and return of purchase price variants",
+      "Joint life annuity between family members (lineal ascendant/descendant) or spouse",
+      "Monthly, quarterly, half-yearly or yearly annuity"
+    ],
+    "eligibility": {
+      "minEntryAge": "25 years (completed)",
+      "maxEntryAge": "85 years (completed); 100 years for Option F",
+      "maturityAge": "Not applicable",
+      "minSumAssured": "Minimum purchase price Rs. 1,00,000 (Rs. 10,00,000 for ages 25–29), subject to minimum annuity",
+      "maxSumAssured": "No limit on purchase price; maximum annuity subject to underwriting",
+      "policyTerm": "Lifetime of annuitant(s)",
+      "premiumPaymentTerm": "Single (purchase price)",
+      "premiumFrequency": "Single premium; minimum annuity Rs. 1,000 per month / Rs. 12,000 per year"
+    },
+    "benefits": {
+      "death": "Depends on the annuity option chosen (for example, nothing under Option A; remaining guaranteed-period annuities under Options B–E; return of purchase price under return-of-purchase-price options).",
+      "maturity": "No maturity benefit.",
+      "survival": "Annuity paid in arrears for life as per the chosen mode and option.",
+      "guaranteed": "Annuity rates are guaranteed at inception.",
+      "nonGuaranteed": "None."
+    },
+    "loan": "Available after 3 months from issue or after the free-look period, under eligible options only.",
+    "surrender": "Available under Annuity Options F and J only.",
+    "exclusions": ["Benefits are strictly as per the annuity option chosen."]
+  },
+  {
+    "id": "new-jeevan-shanti",
+    "name": "LIC's New Jeevan Shanti",
+    "planNo": "758",
+    "uin": "512N338V08",
+    "src": 23,
+    "category": "pension",
+    "subcategory": "deferred-annuity",
+    "productType": "Non-Par, Non-Linked, Individual, Savings, Deferred Annuity Plan",
+    "summary": "A single-premium deferred annuity: pay once, wait 1 to 5 years, then receive a guaranteed pension for life, single or joint.",
+    "summaryTa": "ஒருமுறை செலுத்தி, 1 முதல் 5 ஆண்டுகள் காத்திருந்த பிறகு வாழ்நாள் உறுதியான ஓய்வூதியம் பெறும் திட்டம். தனி அல்லது கூட்டு ஆயுள்.",
+    "audience": ["People planning pension income a few years ahead"],
+    "keyFeatures": [
+      "Deferment period of 1 to 5 years",
+      "Single life or joint life deferred annuity",
+      "Annuity rates guaranteed at inception",
+      "Death benefit payable as per the option, during or after deferment"
+    ],
+    "eligibility": {
+      "minEntryAge": "30 years (last birthday)",
+      "maxEntryAge": "79 years (last birthday)",
+      "maturityAge": "Vesting age 31 to 80 years (last birthday)",
+      "minSumAssured": "Minimum purchase price Rs. 1,50,000, subject to minimum annuity",
+      "maxSumAssured": "No limit; maximum annuity subject to underwriting",
+      "policyTerm": "Deferment 1 to 5 years, then lifetime annuity",
+      "premiumPaymentTerm": "Single",
+      "premiumFrequency": "Single premium; minimum annuity Rs. 1,000 per month / Rs. 12,000 per year"
+    },
+    "benefits": {
+      "death": "As per the annuity option: a death benefit is payable to nominees during or after the deferment period, as defined in the brochure.",
+      "maturity": "No maturity benefit.",
+      "survival": "Annuity paid in arrears for life after the deferment period.",
+      "guaranteed": "Annuity rates are guaranteed at inception.",
+      "nonGuaranteed": "None."
+    },
+    "loan": "Available after 3 months from issue or after the free-look period, whichever is later.",
+    "surrender": "The policy can be surrendered at any time during the policy term, as per the policy document.",
+    "exclusions": []
+  },
+  {
+    "id": "saral-pension",
+    "name": "LIC's Saral Pension",
+    "planNo": "862",
+    "uin": "512N342V05",
+    "src": 24,
+    "category": "pension",
+    "subcategory": "immediate-annuity",
+    "productType": "Non-Par, Non-Linked, Single Premium, Individual Immediate Annuity Plan (IRDAI standard product)",
+    "summary": "IRDAI's standard immediate annuity: pay a lump sum, get a pension for life, and on death 100% of the purchase price is returned to nominees.",
+    "summaryTa": "IRDAI நிலையான உடனடி ஓய்வூதியத் திட்டம். ஒரு தொகை செலுத்தி வாழ்நாள் ஓய்வூதியம்; மரணத்தில் செலுத்திய 100% தொகை நாமினிக்குத் திரும்பும்.",
+    "audience": ["People aged 40 to 80 who want simple, standard pension terms"],
+    "keyFeatures": [
+      "Standard product with the same terms across all life insurers",
+      "Option I: single life annuity with return of 100% purchase price",
+      "Option II: joint life (spouse only) with return of 100% purchase price on last survivor's death"
+    ],
+    "eligibility": {
+      "minEntryAge": "40 years (completed)",
+      "maxEntryAge": "80 years (completed)",
+      "maturityAge": "Not applicable",
+      "minSumAssured": "Minimum purchase price depends on minimum annuity, option and age",
+      "maxSumAssured": "No limit",
+      "policyTerm": "Lifetime of annuitant(s)",
+      "premiumPaymentTerm": "Single",
+      "premiumFrequency": "Single premium; minimum annuity Rs. 1,000 per month / Rs. 12,000 per year"
+    },
+    "benefits": {
+      "death": "100% of purchase price to nominees/legal heirs (on death of the annuitant, or the last survivor under joint life).",
+      "maturity": "No maturity benefit.",
+      "survival": "Annuity paid in arrears for life.",
+      "guaranteed": "Annuity rates guaranteed at inception.",
+      "nonGuaranteed": "None."
+    },
+    "loan": "Available any time after six months from commencement.",
+    "surrender": "Allowed any time after six months from commencement, as per the policy document.",
+    "exclusions": []
+  },
+  {
+    "id": "smart-pension",
+    "name": "LIC's Smart Pension",
+    "planNo": "879",
+    "uin": "512N386V01",
+    "src": 25,
+    "category": "pension",
+    "subcategory": "immediate-annuity",
+    "productType": "Non-Par, Non-Linked, Individual/Group, Savings, Immediate Annuity Plan",
+    "summary": "An immediate annuity plan with a wide range of single and joint life options, including liquidity and advance annuity options.",
+    "summaryTa": "பல தனி மற்றும் கூட்டு ஆயுள் தேர்வுகள், பணப்புழக்க வசதி கொண்ட உடனடி ஓய்வூதியத் திட்டம்.",
+    "audience": ["People converting retirement savings into income who want flexible options"],
+    "keyFeatures": [
+      "Wide range of annuity options (A, B1–B4, C1–C2, D, E1–E5, F, G, H, I, J)",
+      "Liquidity Option and Advanced Annuity Option under eligible options",
+      "Joint life between lineal family members or spouse",
+      "Also offered as a group product"
+    ],
+    "eligibility": {
+      "minEntryAge": "18 years (last birthday)",
+      "maxEntryAge": "65 to 100 years depending on annuity option (85 for most options)",
+      "maturityAge": "Not applicable",
+      "minSumAssured": "Minimum purchase price Rs. 1,00,000, subject to minimum annuity",
+      "maxSumAssured": "No limit, subject to underwriting",
+      "policyTerm": "Lifetime of annuitant(s)",
+      "premiumPaymentTerm": "Single",
+      "premiumFrequency": "Single premium; minimum annuity Rs. 1,000 per month / Rs. 12,000 per year"
+    },
+    "benefits": {
+      "death": "Depends on the annuity option chosen.",
+      "maturity": "No maturity benefit.",
+      "survival": "Annuity paid in arrears for life as per the option.",
+      "guaranteed": "Annuity rates guaranteed at inception.",
+      "nonGuaranteed": "None."
+    },
+    "loan": "Available after 3 months from issue or after the free-look period, under eligible options.",
+    "surrender": "Available under Annuity Options D, E1–E5, F and J only.",
+    "exclusions": []
+  },
+  {
+    "id": "new-jeevan-dhara-ii",
+    "name": "LIC's New Jeevan Dhara II",
+    "planNo": "892",
+    "uin": "512N398V01",
+    "src": 26,
+    "category": "pension",
+    "subcategory": "deferred-annuity",
+    "productType": "Non-Par, Non-Linked, Individual, Savings, Deferred Annuity Plan",
+    "summary": "A deferred annuity with regular or single premium. Annuity rates are guaranteed at the start and a lifetime pension begins after a deferment period of up to 15 years.",
+    "summaryTa": "தொடர் அல்லது ஒருமுறை பிரீமியம் கொண்ட ஒத்திவைக்கப்பட்ட ஓய்வூதியத் திட்டம். 15 ஆண்டுகள் வரை காத்திருப்புக்குப் பின் வாழ்நாள் ஓய்வூதியம்.",
+    "audience": ["Working people planning retirement income in advance"],
+    "keyFeatures": [
+      "Regular premium (deferment 2–15 years) or single premium (1–15 years)",
+      "11 annuity options, single and joint life",
+      "Top-up facility to increase the annuity by paying an additional premium",
+      "Annuity rates guaranteed at inception"
+    ],
+    "eligibility": {
+      "minEntryAge": "18 years (last birthday)",
+      "maxEntryAge": "65 or 70 years minus deferment period, depending on option",
+      "maturityAge": "Vesting age minimum 30; maximum 65 or 70 depending on option (last birthday)",
+      "minSumAssured": "Please confirm with LIC.",
+      "maxSumAssured": "Please confirm with LIC.",
+      "policyTerm": "Not applicable; deferment 1 to 15 years then lifetime annuity",
+      "premiumPaymentTerm": "Regular or Single",
+      "premiumFrequency": "Please confirm with LIC."
+    },
+    "benefits": {
+      "death": "During deferment: 105% of total premiums paid (not less than surrender value). After deferment: as per annuity option.",
+      "maturity": "No maturity benefit.",
+      "survival": "Annuity paid for life after the deferment period, as per the option.",
+      "guaranteed": "Annuity rates guaranteed at inception.",
+      "nonGuaranteed": "None."
+    },
+    "loan": "Available under return-of-premium options, within the surrender value.",
+    "surrender": "Available during deferment under all options; after deferment under specified options only.",
+    "exclusions": []
+  },
+  {
+    "id": "new-pension-plus",
+    "name": "LIC's New Pension Plus",
+    "planNo": "867",
+    "uin": "512L347V01",
+    "src": 21,
+    "category": "pension",
+    "subcategory": "linked-pension",
+    "marketLinked": true,
+    "productType": "Non-Par, Linked, Pension, Individual Savings Plan (unit linked)",
+    "summary": "A unit-linked pension plan that builds a retirement fund in market-linked funds. At vesting, the fund is used to buy an annuity (with up to 60% commutation allowed).",
+    "summaryTa": "சந்தை சார்ந்த நிதிகளில் ஓய்வூதிய நிதியைச் சேர்க்கும் யூனிட் லிங்க்டு ஓய்வூதியத் திட்டம். முதிர்வில் அந்த நிதியைக் கொண்டு ஓய்வூதியம் வாங்க வேண்டும்.",
+    "audience": ["People comfortable with market risk who are building a retirement corpus"],
+    "keyFeatures": [
+      "Single or regular premium; policy term 10 to 42 years",
+      "Five-year lock-in; partial withdrawals only for stipulated reasons after lock-in",
+      "At vesting: buy an annuity, or commute up to 60% and annuitise the rest",
+      "Minimum regular premium Rs. 30,000 yearly (Rs. 3,000 monthly NACH); single premium Rs. 1,00,000"
+    ],
+    "eligibility": {
+      "minEntryAge": "25 years (last birthday)",
+      "maxEntryAge": "75 years (last birthday)",
+      "maturityAge": "Vesting age as per brochure",
+      "minSumAssured": "Not applicable",
+      "maxSumAssured": "Not applicable",
+      "policyTerm": "10 to 42 years, subject to vesting age",
+      "premiumPaymentTerm": "Single, or Regular (same as policy term)",
+      "premiumFrequency": "Single, Yearly, Half-yearly, Quarterly, Monthly (NACH)"
+    },
+    "benefits": {
+      "death": "As per the policy document (fund-value based).",
+      "maturity": "On vesting, the Unit Fund Value is used to purchase an annuity, or up to 60% may be commuted.",
+      "survival": "No periodic survival benefit.",
+      "guaranteed": "Please confirm with LIC.",
+      "nonGuaranteed": "Unit Fund Value depends on market performance and charges. Returns are not guaranteed."
+    },
+    "loan": "Not available.",
+    "surrender": "No surrender or withdrawal during the first five years (lock-in).",
+    "exclusions": ["Investment risk is borne by the policyholder."]
+  },
+  {
+    "id": "index-plus",
+    "name": "LIC's Index Plus",
+    "planNo": "873",
+    "uin": "512L354V01",
+    "src": 58,
+    "category": "ulip",
+    "subcategory": "ulip",
+    "marketLinked": true,
+    "productType": "Non-Par, Linked, Life, Individual Savings Plan (regular premium)",
+    "summary": "A regular-premium unit-linked plan offering life cover with investment in market-linked funds, Guaranteed Additions to the fund, and refund of mortality charges on maturity.",
+    "summaryTa": "சந்தை சார்ந்த நிதிகளில் முதலீட்டுடன் ஆயுள் பாதுகாப்பு தரும் தொடர் பிரீமியம் யூலிப். நிதியில் உறுதியான கூடுதல் யூனிட்கள், முதிர்வில் மரணக் கட்டணம் திரும்பக் கிடைக்கும்.",
+    "audience": ["Long-term investors comfortable with market risk who also want life cover"],
+    "keyFeatures": [
+      "Basic Sum Assured of 7 or 10 times annualised premium (depending on age)",
+      "Guaranteed Additions as a percentage of annual premium added to the fund at specified durations",
+      "Refund of mortality charges on survival to maturity",
+      "Five-year lock-in"
+    ],
+    "eligibility": {
+      "minEntryAge": "90 days (completed)",
+      "maxEntryAge": "Up to 60 years (nearer birthday), depending on cover multiple",
+      "maturityAge": "Please confirm with LIC.",
+      "minSumAssured": "7 or 10 times annualised premium",
+      "maxSumAssured": "7 or 10 times annualised premium",
+      "policyTerm": "Please confirm with LIC.",
+      "premiumPaymentTerm": "Regular premium",
+      "premiumFrequency": "Yearly (min Rs. 30,000), Half-yearly (Rs. 15,000), Quarterly (Rs. 7,500), Monthly NACH (Rs. 2,500)"
+    },
+    "benefits": {
+      "death": "Highest of Basic Sum Assured (reduced by partial withdrawals in the prior two years), Unit Fund Value, or 105% of total premiums paid.",
+      "maturity": "Unit Fund Value plus refund of mortality charges, as per the policy document.",
+      "survival": "No periodic survival benefit.",
+      "guaranteed": "Guaranteed Additions to the fund at specified durations; minimum death benefit of 105% of premiums paid.",
+      "nonGuaranteed": "Unit Fund Value depends on market performance and charges. Returns are not guaranteed."
+    },
+    "loan": "Not available.",
+    "surrender": "No surrender or withdrawal during the first five years (lock-in).",
+    "exclusions": ["Investment risk is borne by the policyholder."]
+  },
+  {
+    "id": "nivesh-plus",
+    "name": "LIC's Nivesh Plus",
+    "planNo": "749",
+    "uin": "512L317V02",
+    "src": 59,
+    "category": "ulip",
+    "subcategory": "ulip",
+    "marketLinked": true,
+    "tags": ["single-premium"],
+    "productType": "Non-Par, Single Premium, Linked, Life, Individual Savings Plan",
+    "summary": "A single-premium unit-linked plan with life cover of 1.25 or 10 times the single premium and Guaranteed Additions to the fund.",
+    "summaryTa": "ஒருமுறை பிரீமியம் யூலிப். ஒற்றைப் பிரீமியத்தின் 1.25 அல்லது 10 மடங்கு ஆயுள் பாதுகாப்பு, நிதியில் உறுதியான கூடுதல் யூனிட்கள்.",
+    "audience": ["Investors with a lump sum who accept market risk"],
+    "keyFeatures": [
+      "Option 1: cover 1.25 times single premium; Option 2: 10 times single premium",
+      "Guaranteed Additions as a percentage of single premium at specified durations",
+      "Partial withdrawals after lock-in",
+      "Minimum single premium Rs. 1,25,000"
+    ],
+    "eligibility": {
+      "minEntryAge": "90 days (completed)",
+      "maxEntryAge": "Option 1: 70 years; Option 2: 35 years (nearer birthday)",
+      "maturityAge": "Minimum 18 (completed); maximum 85 (Option 1) or 50 (Option 2)",
+      "minSumAssured": "1.25 or 10 times single premium",
+      "maxSumAssured": "1.25 or 10 times single premium",
+      "policyTerm": "Option 1: 10–25 years; Option 2: 10–25, 10–20 or 10 years depending on age",
+      "premiumPaymentTerm": "Single",
+      "premiumFrequency": "Single premium only"
+    },
+    "benefits": {
+      "death": "Higher of Basic Sum Assured (reduced by partial withdrawals in the prior two years) or Unit Fund Value.",
+      "maturity": "Unit Fund Value as per the policy document.",
+      "survival": "No periodic survival benefit.",
+      "guaranteed": "Guaranteed Additions to the fund at specified durations.",
+      "nonGuaranteed": "Unit Fund Value depends on market performance and charges. Returns are not guaranteed."
+    },
+    "loan": "Not available.",
+    "surrender": "No surrender or withdrawal during the first five years (lock-in).",
+    "exclusions": ["Investment risk is borne by the policyholder."]
+  },
+  {
+    "id": "siip",
+    "name": "LIC's SIIP",
+    "planNo": "752",
+    "uin": "512L334V02",
+    "src": 60,
+    "category": "ulip",
+    "subcategory": "ulip",
+    "marketLinked": true,
+    "productType": "Non-Par, Linked, Life, Individual, Savings Plan (regular premium)",
+    "summary": "A regular-premium unit-linked plan for systematic investing with life cover, Guaranteed Additions to the fund and refund of mortality charges at maturity.",
+    "summaryTa": "முறையான முதலீட்டுக்கான தொடர் பிரீமியம் யூலிப். ஆயுள் பாதுகாப்பு, உறுதியான கூடுதல் யூனிட்கள், முதிர்வில் மரணக் கட்டணம் திரும்பக் கிடைக்கும்.",
+    "audience": ["Regular savers who accept market risk"],
+    "keyFeatures": [
+      "Basic Sum Assured 10 times (up to age 54) or 7 times (55–65) annualised premium",
+      "Policy term 10 to 25 years",
+      "Guaranteed Additions to the fund and refund of mortality charges on maturity",
+      "Five-year lock-in"
+    ],
+    "eligibility": {
+      "minEntryAge": "30 days (completed)",
+      "maxEntryAge": "65 years (nearer birthday)",
+      "maturityAge": "Minimum 18 (completed), maximum 85 years",
+      "minSumAssured": "7 or 10 times annualised premium",
+      "maxSumAssured": "7 or 10 times annualised premium",
+      "policyTerm": "10 to 25 years",
+      "premiumPaymentTerm": "Same as policy term",
+      "premiumFrequency": "Yearly (min Rs. 42,000), Half-yearly (Rs. 21,000), Quarterly (Rs. 10,500), Monthly NACH (Rs. 3,500)"
+    },
+    "benefits": {
+      "death": "Highest of Basic Sum Assured (reduced by partial withdrawals in the prior two years), Unit Fund Value, or 105% of total premiums paid.",
+      "maturity": "Unit Fund Value plus refund of mortality charges, as per the policy document.",
+      "survival": "No periodic survival benefit.",
+      "guaranteed": "Guaranteed Additions to the fund; minimum death benefit of 105% of premiums paid.",
+      "nonGuaranteed": "Unit Fund Value depends on market performance and charges. Returns are not guaranteed."
+    },
+    "loan": "Not available.",
+    "surrender": "No surrender or withdrawal during the first five years (lock-in).",
+    "exclusions": ["Investment risk is borne by the policyholder."]
+  },
+  {
+    "id": "protection-plus",
+    "name": "LIC's Protection Plus",
+    "planNo": "886",
+    "uin": "512L361V01",
+    "src": 61,
+    "category": "ulip",
+    "subcategory": "ulip",
+    "marketLinked": true,
+    "productType": "Non-Par, Linked, Life, Individual, Savings Plan",
+    "summary": "A unit-linked plan focused on higher life cover, with limited premium payment and top-up premiums allowed.",
+    "summaryTa": "அதிக ஆயுள் பாதுகாப்பை மையமாகக் கொண்ட யூலிப். குறைந்த கால பிரீமியம், கூடுதல் (டாப்-அப்) பிரீமியம் வசதி.",
+    "audience": ["Investors who want market-linked savings with a larger cover component"],
+    "keyFeatures": [
+      "PPT 5, 7, 10 or 15 years with policy terms of 10 to 25 years",
+      "Basic Sum Assured = 10 times annualised premium × chosen multiple",
+      "Top-up premiums from Rs. 1,000",
+      "Linked Accidental Death Benefit Rider available"
+    ],
+    "eligibility": {
+      "minEntryAge": "Please confirm with LIC.",
+      "maxEntryAge": "50 years (PPT 5) or 65 years (PPT 7, 10, 15), nearer birthday",
+      "maturityAge": "Please confirm with LIC.",
+      "minSumAssured": "10 times annualised premium × Basic Sum Assured multiple",
+      "maxSumAssured": "Please confirm with LIC.",
+      "policyTerm": "10, 15, 20 or 25 years (15–25 for PPT 15)",
+      "premiumPaymentTerm": "5, 7, 10 or 15 years",
+      "premiumFrequency": "Monthly, Quarterly, Half-yearly, Yearly (minimums depend on PPT; e.g. Rs. 60,000 yearly for PPT 5/7/10)"
+    },
+    "benefits": {
+      "death": "Highest of Basic Sum Assured (reduced by partial withdrawals in prior two years), Base Premium Fund Value, or 105% of base premiums paid; plus top-up related benefit.",
+      "maturity": "Fund value as per the policy document.",
+      "survival": "No periodic survival benefit.",
+      "guaranteed": "Minimum death benefit of 105% of base premiums paid.",
+      "nonGuaranteed": "Fund value depends on market performance and charges. Returns are not guaranteed."
+    },
+    "loan": "Not available.",
+    "surrender": "No surrender or withdrawal during the first five years (lock-in).",
+    "exclusions": ["Investment risk is borne by the policyholder."]
+  }
+]
